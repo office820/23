@@ -1,3 +1,7 @@
+# iPhone widgets
+
+This repo has two Scriptable widgets: **Meeting Notes** (below) and **Villas Today** (Hospitable, further down).
+
 # Next Meeting + Important Notes — iPhone widget
 
 A home-screen widget that shows:
@@ -76,3 +80,29 @@ Run this prompt on a schedule (for example, weekdays at 7:00 and 13:00) in a Cla
   ]
 }
 ```
+
+---
+
+# Villas Today — Hospitable widget
+
+`widget/HospitableWidget.js` shows how the portfolio is doing today:
+
+* **KPIs:** occupancy today, next 7 days, next 30 days and last 30 days (green ≥ 70%, orange ≥ 40%, red below 40%), ADR and RevPAR for the last 30 days, check-ins and check-outs today, and bookings made in the last 24 hours.
+* **Empty today:** each villa that has no guest and isn't blocked, with **how many days it has been empty**, **today's rate** and when the next guest arrives. Villas that have been empty longest come first. The dot shows how long: red for 14+ days, orange for 5+, green for less.
+* **Low booking volume:** villas below 40% occupancy for the next 30 days, lowest first, with last-30-day occupancy for comparison. Villas blocked today are hidden from this list (set `hideBlockedFromLowVolume`).
+
+| Size | Shows |
+|---|---|
+| Small | Occupancy today, villa counts, next 30 days, ADR, check-ins and check-outs |
+| Medium | 4 KPI tiles and the top 3 empty villas |
+| Large | 8 KPI tiles, the top 6 empty villas and the top 4 low-volume villas |
+
+**Setup:** add it in Scriptable the same way as the Meeting Notes widget. It uses the **same GitHub token**: if you already saved one, just run it and pick a preview. Tapping the widget opens the Hospitable calendar.
+
+**Data:** a Claude scheduled task rebuilds `data/hospitable-summary.json` from Hospitable following `scripts/HOSPITABLE_REFRESH.md`. The numbers are worked out by `scripts/build_hospitable_summary.py`.
+
+How the numbers are calculated:
+* Occupancy = booked nights ÷ (number of listings × days). Every listed Hospitable listing counts, including blocked ones.
+* "Days empty" counts from the last checkout. If there was no stay in the last 90 days, it shows "no stay 90d+".
+* ADR = accommodation revenue to the host ÷ booked nights in the last 30 days. Each stay's revenue is spread evenly over its nights.
+* Today's rate is the price in the Hospitable calendar for tonight.
