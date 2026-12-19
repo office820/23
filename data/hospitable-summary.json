@@ -1,26 +1,26 @@
 {
- "updated_at": "2026-12-18T22:40:53Z",
+ "updated_at": "2026-12-19T06:40:43Z",
  "date": "2026-12-19",
  "currency": "IDR",
  "kpis": {
   "villas": 52,
-  "occupied_today": 24,
-  "empty_today": 18,
+  "occupied_today": 26,
+  "empty_today": 16,
   "blocked_today": 10,
-  "occupancy_today": 0.462,
-  "occupancy_next7": 0.448,
-  "occupancy_next30": 0.363,
-  "occupancy_last30": 0.501,
-  "adr_last30": 1642683,
-  "revpar_last30": 822394,
-  "revenue_last30": 1282935338,
-  "revenue_on_books_next30": 1480268442,
-  "checkins_today": 1,
+  "occupancy_today": 0.5,
+  "occupancy_next7": 0.47,
+  "occupancy_next30": 0.381,
+  "occupancy_last30": 0.504,
+  "adr_last30": 1641467,
+  "revpar_last30": 827047,
+  "revenue_last30": 1290193402,
+  "revenue_on_books_next30": 1524187988,
+  "checkins_today": 2,
   "checkouts_today": 2,
-  "new_bookings_24h": 4,
-  "low_volume_count": 30,
-  "avg_rate_empty_today": 2106351,
-  "unsold_value_today": 37914321
+  "new_bookings_24h": 5,
+  "low_volume_count": 29,
+  "avg_rate_empty_today": 2223547,
+  "unsold_value_today": 35576747
  },
  "empty_today": [
   {
@@ -45,7 +45,7 @@
    "name": "Villa Arkas",
    "days_empty": 71,
    "empty_since": "2026-10-09",
-   "rate_today": 3721982,
+   "rate_today": 3585069,
    "next_checkin": "2026-12-21",
    "days_until_next": 2,
    "occ_next30": 0.6
@@ -63,7 +63,7 @@
    "name": "Jimbaran 1 BR No.3",
    "days_empty": 17,
    "empty_since": "2026-12-02",
-   "rate_today": 666056,
+   "rate_today": 650000,
    "next_checkin": "2026-12-23",
    "days_until_next": 4,
    "occ_next30": 0.1
@@ -72,7 +72,7 @@
    "name": "Jimbaran 1 BR No.4",
    "days_empty": 17,
    "empty_since": "2026-12-02",
-   "rate_today": 687463,
+   "rate_today": 650000,
    "next_checkin": "2026-12-24",
    "days_until_next": 5,
    "occ_next30": 0.27
@@ -108,7 +108,7 @@
    "name": "Ellure Ember Villa",
    "days_empty": 12,
    "empty_since": "2026-12-07",
-   "rate_today": 1689568,
+   "rate_today": 1674214,
    "next_checkin": "2026-12-25",
    "days_until_next": 6,
    "occ_next30": 0.27
@@ -144,52 +144,34 @@
    "name": "Localita Jimbaran",
    "days_empty": 5,
    "empty_since": "2026-12-14",
-   "rate_today": 2911898,
-   "next_checkin": "2026-12-27",
-   "days_until_next": 8,
-   "occ_next30": 0.2
+   "rate_today": 2921973,
+   "next_checkin": "2026-12-26",
+   "days_until_next": 7,
+   "occ_next30": 0.23
   },
   {
    "name": "Green Dream 3",
    "days_empty": 4,
    "empty_since": "2026-12-15",
-   "rate_today": 1947661,
+   "rate_today": 1691901,
    "next_checkin": "2026-12-26",
    "days_until_next": 7,
    "occ_next30": 0.3
   },
   {
-   "name": "Villa Askara C",
-   "days_empty": 2,
-   "empty_since": "2026-12-17",
-   "rate_today": 917397,
-   "next_checkin": "2026-12-20",
-   "days_until_next": 1,
-   "occ_next30": 0.4
-  },
-  {
    "name": "Ellure Ash Villa",
    "days_empty": 0,
    "empty_since": "2026-12-19",
-   "rate_today": 2599845,
+   "rate_today": 2500000,
    "next_checkin": "2026-12-24",
    "days_until_next": 5,
    "occ_next30": 0.03
-  },
-  {
-   "name": "Villa Askara D",
-   "days_empty": 0,
-   "empty_since": "2026-12-19",
-   "rate_today": 868861,
-   "next_checkin": "2026-12-28",
-   "days_until_next": 9,
-   "occ_next30": 0.7
   }
  ],
  "blocked_today": [
   {
    "name": "Villa Nuravi Pererenan Beach",
-   "rate_today": 3514502,
+   "rate_today": 2381921,
    "next_checkin": "2026-12-26"
   },
   {
@@ -213,11 +195,6 @@
    "next_checkin": "2026-12-22"
   },
   {
-   "name": "The Apsara Hideaway Pererenan",
-   "rate_today": 1684783,
-   "next_checkin": null
-  },
-  {
    "name": "Duplex Berawa | 2 x 3BR Private Pool Villas",
    "rate_today": 5182770,
    "next_checkin": null
@@ -228,8 +205,13 @@
    "next_checkin": null
   },
   {
+   "name": "Villa Askara D",
+   "rate_today": 868861,
+   "next_checkin": "2026-12-28"
+  },
+  {
    "name": "Ellure Pearl Villa",
-   "rate_today": 3034968,
+   "rate_today": 2909673,
    "next_checkin": "2026-12-29"
   },
   {
@@ -256,12 +238,6 @@
    "occ_next30": 0.0,
    "occ_last30": 0.63,
    "status": "empty"
-  },
-  {
-   "name": "The Apsara Hideaway Pererenan",
-   "occ_next30": 0.0,
-   "occ_last30": 0.83,
-   "status": "blocked"
   },
   {
    "name": "Villa Arakana Jimbaran",
@@ -342,16 +318,16 @@
    "status": "occupied"
   },
   {
-   "name": "Localita Jimbaran",
-   "occ_next30": 0.2,
-   "occ_last30": 0.43,
-   "status": "empty"
-  },
-  {
    "name": "Villa Kamaya No.3",
    "occ_next30": 0.2,
    "occ_last30": 0.4,
    "status": "blocked"
+  },
+  {
+   "name": "Localita Jimbaran",
+   "occ_next30": 0.23,
+   "occ_last30": 0.43,
+   "status": "empty"
   },
   {
    "name": "Villa Kamaya No.2",
@@ -466,7 +442,7 @@
    "days_empty": 9,
    "next_checkin": "2026-12-26",
    "days_until_next": 7,
-   "rate_today": 3514502
+   "rate_today": 2381921
   },
   {
    "id": "bbf77f77-38a6-4a00-ac3f-666059d22ccf",
@@ -706,7 +682,7 @@
    "days_empty": 4,
    "next_checkin": "2026-12-26",
    "days_until_next": 7,
-   "rate_today": 1947661
+   "rate_today": 1691901
   },
   {
    "id": "fa34828c-caad-4ad7-a440-71bf6a06f1fd",
@@ -729,18 +705,14 @@
    "id": "45978765-ce48-42f6-9016-66773e2be28b",
    "name": "The Apsara Hideaway Pererenan",
    "bedrooms": 2,
-   "status": "blocked",
+   "status": "occupied",
    "checkin_today": false,
    "checkout_today": false,
-   "occ_next7": 0.0,
-   "occ_next30": 0.0,
-   "occ_last30": 0.83,
-   "adr_last30": 1166667,
-   "empty_since": "2026-12-14",
-   "days_empty": 5,
-   "next_checkin": null,
-   "days_until_next": null,
-   "rate_today": 1684783
+   "occ_next7": 1.0,
+   "occ_next30": 0.87,
+   "occ_last30": 1.0,
+   "adr_last30": 1214158,
+   "checkout": "2027-01-14"
   },
   {
    "id": "e4cd8eae-f5e0-4b0f-ac5c-36d6e63a22cc",
@@ -823,14 +795,14 @@
    "checkin_today": false,
    "checkout_today": false,
    "occ_next7": 0.0,
-   "occ_next30": 0.2,
+   "occ_next30": 0.23,
    "occ_last30": 0.43,
    "adr_last30": 2322880,
    "empty_since": "2026-12-14",
    "days_empty": 5,
-   "next_checkin": "2026-12-27",
-   "days_until_next": 8,
-   "rate_today": 2911898
+   "next_checkin": "2026-12-26",
+   "days_until_next": 7,
+   "rate_today": 2921973
   },
   {
    "id": "0faebc1e-031f-4e56-95e9-c50972edffe3",
@@ -907,7 +879,7 @@
    "days_empty": 17,
    "next_checkin": "2026-12-24",
    "days_until_next": 5,
-   "rate_today": 687463
+   "rate_today": 650000
   },
   {
    "id": "207b38bd-3e56-4451-9e6f-70657ae5ade1",
@@ -924,7 +896,7 @@
    "days_empty": 17,
    "next_checkin": "2026-12-23",
    "days_until_next": 4,
-   "rate_today": 666056
+   "rate_today": 650000
   },
   {
    "id": "67e0473c-9bf6-4769-bfd2-83f334c2c9c6",
@@ -1012,24 +984,20 @@
    "id": "8da3d9e9-c6fd-401f-8827-448e07a90bde",
    "name": "Villa Askara C",
    "bedrooms": 1,
-   "status": "empty",
-   "checkin_today": false,
+   "status": "occupied",
+   "checkin_today": true,
    "checkout_today": false,
-   "occ_next7": 0.86,
-   "occ_next30": 0.4,
+   "occ_next7": 1.0,
+   "occ_next30": 0.43,
    "occ_last30": 0.9,
    "adr_last30": 867809,
-   "empty_since": "2026-12-17",
-   "days_empty": 2,
-   "next_checkin": "2026-12-20",
-   "days_until_next": 1,
-   "rate_today": 917397
+   "checkout": "2026-12-20"
   },
   {
    "id": "1b706a4b-d9f5-432d-b3d2-73f1a6ec3118",
    "name": "Villa Askara D",
    "bedrooms": 1,
-   "status": "empty",
+   "status": "blocked",
    "checkin_today": false,
    "checkout_today": true,
    "occ_next7": 0.0,
@@ -1057,7 +1025,7 @@
    "days_empty": 15,
    "next_checkin": "2026-12-29",
    "days_until_next": 10,
-   "rate_today": 3034968
+   "rate_today": 2909673
   },
   {
    "id": "fbf9049b-b33d-45f5-98d6-c3262cb18a4d",
@@ -1087,7 +1055,7 @@
    "days_empty": 0,
    "next_checkin": "2026-12-24",
    "days_until_next": 5,
-   "rate_today": 2599845
+   "rate_today": 2500000
   },
   {
    "id": "76786161-a242-45e2-bbd7-c38977650885",
@@ -1104,7 +1072,7 @@
    "days_empty": 12,
    "next_checkin": "2026-12-25",
    "days_until_next": 6,
-   "rate_today": 1689568
+   "rate_today": 1674214
   },
   {
    "id": "07ce487f-d05e-442e-b233-dcc256058724",
@@ -1147,7 +1115,7 @@
    "days_empty": 71,
    "next_checkin": "2026-12-21",
    "days_until_next": 2,
-   "rate_today": 3721982
+   "rate_today": 3585069
   },
   {
    "id": "964755f2-8adc-484d-b102-b1ecbd37b3dd",
