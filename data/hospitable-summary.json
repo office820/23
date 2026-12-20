@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T22:40:49Z",
+ "updated_at": "2026-12-20T06:41:23Z",
  "date": "2026-12-20",
  "currency": "IDR",
  "kpis": {
@@ -17,10 +17,10 @@
   "revenue_on_books_next30": 1536344694,
   "checkins_today": 2,
   "checkouts_today": 1,
-  "new_bookings_24h": 6,
+  "new_bookings_24h": 3,
   "low_volume_count": 30,
-  "avg_rate_empty_today": 2205820,
-  "unsold_value_today": 35293124
+  "avg_rate_empty_today": 2151820,
+  "unsold_value_today": 34429114
  },
  "empty_today": [
   {
@@ -36,7 +36,7 @@
    "name": "Villa Arkas",
    "days_empty": 72,
    "empty_since": "2026-10-09",
-   "rate_today": 3641778,
+   "rate_today": 3294116,
    "next_checkin": "2026-12-21",
    "days_until_next": 1,
    "occ_next30": 0.63
@@ -90,7 +90,7 @@
    "name": "Ellure Ember Villa",
    "days_empty": 13,
    "empty_since": "2026-12-07",
-   "rate_today": 1672072,
+   "rate_today": 1530770,
    "next_checkin": "2026-12-25",
    "days_until_next": 5,
    "occ_next30": 0.27
@@ -144,7 +144,7 @@
    "name": "Green Dream 3",
    "days_empty": 5,
    "empty_since": "2026-12-15",
-   "rate_today": 2001361,
+   "rate_today": 1626315,
    "next_checkin": "2026-12-26",
    "days_until_next": 6,
    "occ_next30": 0.3
@@ -171,7 +171,7 @@
  "blocked_today": [
   {
    "name": "Villa Nuravi Pererenan Beach",
-   "rate_today": 2976230,
+   "rate_today": 2282388,
    "next_checkin": "2026-12-26"
   },
   {
@@ -206,7 +206,7 @@
   },
   {
    "name": "Ellure Pearl Villa",
-   "rate_today": 2807751,
+   "rate_today": 2629036,
    "next_checkin": "2026-12-29"
   }
  ],
@@ -438,7 +438,7 @@
    "days_empty": 10,
    "next_checkin": "2026-12-26",
    "days_until_next": 6,
-   "rate_today": 2976230
+   "rate_today": 2282388
   },
   {
    "id": "bbf77f77-38a6-4a00-ac3f-666059d22ccf",
@@ -678,7 +678,7 @@
    "days_empty": 5,
    "next_checkin": "2026-12-26",
    "days_until_next": 6,
-   "rate_today": 2001361
+   "rate_today": 1626315
   },
   {
    "id": "fa34828c-caad-4ad7-a440-71bf6a06f1fd",
@@ -1017,7 +1017,7 @@
    "days_empty": 16,
    "next_checkin": "2026-12-29",
    "days_until_next": 9,
-   "rate_today": 2807751
+   "rate_today": 2629036
   },
   {
    "id": "fbf9049b-b33d-45f5-98d6-c3262cb18a4d",
@@ -1064,7 +1064,7 @@
    "days_empty": 13,
    "next_checkin": "2026-12-25",
    "days_until_next": 5,
-   "rate_today": 1672072
+   "rate_today": 1530770
   },
   {
    "id": "07ce487f-d05e-442e-b233-dcc256058724",
@@ -1107,7 +1107,7 @@
    "days_empty": 72,
    "next_checkin": "2026-12-21",
    "days_until_next": 1,
-   "rate_today": 3641778
+   "rate_today": 3294116
   },
   {
    "id": "964755f2-8adc-484d-b102-b1ecbd37b3dd",
