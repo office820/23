@@ -1,37 +1,28 @@
 {
- "updated_at": "2026-12-20T22:40:28Z",
+ "updated_at": "2026-12-21T06:40:40Z",
  "date": "2026-12-21",
  "currency": "IDR",
  "kpis": {
   "villas": 52,
-  "occupied_today": 26,
-  "empty_today": 18,
-  "blocked_today": 8,
-  "occupancy_today": 0.5,
-  "occupancy_next7": 0.5,
-  "occupancy_next30": 0.369,
+  "occupied_today": 27,
+  "empty_today": 16,
+  "blocked_today": 9,
+  "occupancy_today": 0.519,
+  "occupancy_next7": 0.505,
+  "occupancy_next30": 0.37,
   "occupancy_last30": 0.502,
   "adr_last30": 1643598,
   "revpar_last30": 824960,
   "revenue_last30": 1286937003,
-  "revenue_on_books_next30": 1523290657,
-  "checkins_today": 4,
+  "revenue_on_books_next30": 1527840469,
+  "checkins_today": 5,
   "checkouts_today": 6,
-  "new_bookings_24h": 3,
+  "new_bookings_24h": 4,
   "low_volume_count": 31,
-  "avg_rate_empty_today": 1719309,
-  "unsold_value_today": 30947564
+  "avg_rate_empty_today": 1560182,
+  "unsold_value_today": 24962918
  },
  "empty_today": [
-  {
-   "name": "Villa Ellure Ash Jimbaran",
-   "days_empty": null,
-   "empty_since": null,
-   "rate_today": 2500000,
-   "next_checkin": "2026-12-29",
-   "days_until_next": 8,
-   "occ_next30": 0.03
-  },
   {
    "name": "Villa Hidden Kana Ubud",
    "days_empty": 22,
@@ -72,7 +63,7 @@
    "name": "Villa Millie Umalas",
    "days_empty": 15,
    "empty_since": "2026-12-06",
-   "rate_today": 2093157,
+   "rate_today": 2000000,
    "next_checkin": "2026-12-29",
    "days_until_next": 8,
    "occ_next30": 0.3
@@ -81,7 +72,7 @@
    "name": "Ellure Ember Villa",
    "days_empty": 14,
    "empty_since": "2026-12-07",
-   "rate_today": 1670159,
+   "rate_today": 1583060,
    "next_checkin": "2026-12-25",
    "days_until_next": 4,
    "occ_next30": 0.27
@@ -108,7 +99,7 @@
    "name": "Villa Nuravi Pererenan Beach",
    "days_empty": 11,
    "empty_since": "2026-12-10",
-   "rate_today": 2525149,
+   "rate_today": 2250000,
    "next_checkin": "2026-12-26",
    "days_until_next": 5,
    "occ_next30": 0.5
@@ -135,19 +126,10 @@
    "name": "Green Dream 3",
    "days_empty": 6,
    "empty_since": "2026-12-15",
-   "rate_today": 1872145,
+   "rate_today": 1520317,
    "next_checkin": "2026-12-26",
    "days_until_next": 5,
    "occ_next30": 0.3
-  },
-  {
-   "name": "Ellure Ash Villa",
-   "days_empty": 2,
-   "empty_since": "2026-12-19",
-   "rate_today": 2500000,
-   "next_checkin": "2026-12-24",
-   "days_until_next": 3,
-   "occ_next30": 0.03
   },
   {
    "name": "Villa Askara D",
@@ -162,7 +144,7 @@
    "name": "Green Dream 2",
    "days_empty": 0,
    "empty_since": "2026-12-21",
-   "rate_today": 1625796,
+   "rate_today": 1500000,
    "next_checkin": null,
    "days_until_next": null,
    "occ_next30": 0.0
@@ -180,7 +162,7 @@
    "name": "Waveside Apartment No.2 Seseh",
    "days_empty": 0,
    "empty_since": "2026-12-21",
-   "rate_today": 601617,
+   "rate_today": 550000,
    "next_checkin": null,
    "days_until_next": null,
    "occ_next30": 0.0
@@ -224,8 +206,13 @@
   },
   {
    "name": "Ellure Pearl Villa",
-   "rate_today": 2594749,
+   "rate_today": 2506135,
    "next_checkin": "2026-12-29"
+  },
+  {
+   "name": "Ellure Ash Villa",
+   "rate_today": 2500000,
+   "next_checkin": "2026-12-24"
   }
  ],
  "low_volume": [
@@ -287,7 +274,7 @@
    "name": "Ellure Ash Villa",
    "occ_next30": 0.03,
    "occ_last30": 0.13,
-   "status": "empty"
+   "status": "blocked"
   },
   {
    "name": "Jimbaran 2 BR",
@@ -296,16 +283,16 @@
    "status": "occupied"
   },
   {
-   "name": "Villa Ellure Ash Jimbaran",
-   "occ_next30": 0.03,
-   "occ_last30": 0.0,
-   "status": "empty"
-  },
-  {
    "name": "Jimbaran 1 BR No.3",
    "occ_next30": 0.1,
    "occ_last30": 0.33,
    "status": "empty"
+  },
+  {
+   "name": "Villa Ellure Ash Jimbaran",
+   "occ_next30": 0.1,
+   "occ_last30": 0.0,
+   "status": "occupied"
   },
   {
    "name": "Villa Luxfield No.2 Cemagi",
@@ -462,7 +449,7 @@
    "days_empty": 11,
    "next_checkin": "2026-12-26",
    "days_until_next": 5,
-   "rate_today": 2525149
+   "rate_today": 2250000
   },
   {
    "id": "bbf77f77-38a6-4a00-ac3f-666059d22ccf",
@@ -522,7 +509,7 @@
    "days_empty": 0,
    "next_checkin": null,
    "days_until_next": null,
-   "rate_today": 601617
+   "rate_today": 550000
   },
   {
    "id": "8c33c020-3653-4aa6-a65d-d4d44c40799a",
@@ -591,7 +578,7 @@
    "days_empty": 15,
    "next_checkin": "2026-12-29",
    "days_until_next": 8,
-   "rate_today": 2093157
+   "rate_today": 2000000
   },
   {
    "id": "07275a31-339c-4e1f-a9b0-566672a92c7a",
@@ -631,18 +618,14 @@
    "id": "2e419c48-506f-4f76-a2a6-9be5c7bdf3de",
    "name": "Villa Ellure Ash Jimbaran",
    "bedrooms": 4,
-   "status": "empty",
-   "checkin_today": false,
+   "status": "occupied",
+   "checkin_today": true,
    "checkout_today": false,
-   "occ_next7": 0.0,
-   "occ_next30": 0.03,
+   "occ_next7": 0.29,
+   "occ_next30": 0.1,
    "occ_last30": 0.0,
    "adr_last30": null,
-   "empty_since": null,
-   "days_empty": null,
-   "next_checkin": "2026-12-29",
-   "days_until_next": 8,
-   "rate_today": 2500000
+   "checkout": "2026-12-23"
   },
   {
    "id": "4e47978b-7048-49ad-b184-98f1f05a98f7",
@@ -706,7 +689,7 @@
    "days_empty": 6,
    "next_checkin": "2026-12-26",
    "days_until_next": 5,
-   "rate_today": 1872145
+   "rate_today": 1520317
   },
   {
    "id": "fa34828c-caad-4ad7-a440-71bf6a06f1fd",
@@ -766,7 +749,7 @@
    "days_empty": 0,
    "next_checkin": null,
    "days_until_next": null,
-   "rate_today": 1625796
+   "rate_today": 1500000
   },
   {
    "id": "fd21bff2-14cf-4c5f-90a7-32f6d6d0d278",
@@ -1049,7 +1032,7 @@
    "days_empty": 17,
    "next_checkin": "2026-12-29",
    "days_until_next": 8,
-   "rate_today": 2594749
+   "rate_today": 2506135
   },
   {
    "id": "fbf9049b-b33d-45f5-98d6-c3262cb18a4d",
@@ -1068,7 +1051,7 @@
    "id": "00ff32f0-3063-4a4b-93b0-06c207930b0e",
    "name": "Ellure Ash Villa",
    "bedrooms": 4,
-   "status": "empty",
+   "status": "blocked",
    "checkin_today": false,
    "checkout_today": false,
    "occ_next7": 0.14,
@@ -1096,7 +1079,7 @@
    "days_empty": 14,
    "next_checkin": "2026-12-25",
    "days_until_next": 4,
-   "rate_today": 1670159
+   "rate_today": 1583060
   },
   {
    "id": "07ce487f-d05e-442e-b233-dcc256058724",
