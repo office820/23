@@ -1,49 +1,49 @@
 {
- "updated_at": "2026-12-21T06:40:40Z",
- "date": "2026-12-21",
+ "updated_at": "2026-12-21T22:40:33Z",
+ "date": "2026-12-22",
  "currency": "IDR",
  "kpis": {
   "villas": 52,
-  "occupied_today": 27,
-  "empty_today": 16,
-  "blocked_today": 9,
-  "occupancy_today": 0.519,
-  "occupancy_next7": 0.505,
+  "occupied_today": 23,
+  "empty_today": 21,
+  "blocked_today": 8,
+  "occupancy_today": 0.442,
+  "occupancy_next7": 0.53,
   "occupancy_next30": 0.37,
-  "occupancy_last30": 0.502,
-  "adr_last30": 1643598,
-  "revpar_last30": 824960,
-  "revenue_last30": 1286937003,
-  "revenue_on_books_next30": 1527840469,
-  "checkins_today": 5,
+  "occupancy_last30": 0.501,
+  "adr_last30": 1651197,
+  "revpar_last30": 826657,
+  "revenue_last30": 1289585219,
+  "revenue_on_books_next30": 1524495865,
+  "checkins_today": 2,
   "checkouts_today": 6,
   "new_bookings_24h": 4,
-  "low_volume_count": 31,
-  "avg_rate_empty_today": 1560182,
-  "unsold_value_today": 24962918
+  "low_volume_count": 30,
+  "avg_rate_empty_today": 1602050,
+  "unsold_value_today": 33643042
  },
  "empty_today": [
   {
    "name": "Villa Hidden Kana Ubud",
-   "days_empty": 22,
+   "days_empty": 23,
    "empty_since": "2026-11-29",
-   "rate_today": 2604736,
+   "rate_today": 2802844,
    "next_checkin": "2026-12-25",
-   "days_until_next": 4,
+   "days_until_next": 3,
    "occ_next30": 0.47
   },
   {
    "name": "Jimbaran 1 BR No.3",
-   "days_empty": 19,
+   "days_empty": 20,
    "empty_since": "2026-12-02",
    "rate_today": 650000,
    "next_checkin": "2026-12-23",
-   "days_until_next": 2,
+   "days_until_next": 1,
    "occ_next30": 0.1
   },
   {
    "name": "Villa Ellure Ember Jimbaran",
-   "days_empty": 18,
+   "days_empty": 19,
    "empty_since": "2026-12-03",
    "rate_today": 1300000,
    "next_checkin": null,
@@ -52,146 +52,186 @@
   },
   {
    "name": "Villa Localita Azul Cepaka",
-   "days_empty": 15,
+   "days_empty": 16,
    "empty_since": "2026-12-06",
-   "rate_today": 1387817,
+   "rate_today": 1376244,
    "next_checkin": "2026-12-23",
-   "days_until_next": 2,
+   "days_until_next": 1,
    "occ_next30": 0.17
   },
   {
    "name": "Villa Millie Umalas",
-   "days_empty": 15,
+   "days_empty": 16,
    "empty_since": "2026-12-06",
-   "rate_today": 2000000,
+   "rate_today": 2254106,
    "next_checkin": "2026-12-29",
-   "days_until_next": 8,
+   "days_until_next": 7,
    "occ_next30": 0.3
   },
   {
    "name": "Ellure Ember Villa",
-   "days_empty": 14,
+   "days_empty": 15,
    "empty_since": "2026-12-07",
-   "rate_today": 1583060,
+   "rate_today": 1671448,
    "next_checkin": "2026-12-25",
-   "days_until_next": 4,
+   "days_until_next": 3,
    "occ_next30": 0.27
   },
   {
    "name": "Luméa 2 BR Villa - View, Pool, Sunset, Calm, Light",
-   "days_empty": 13,
+   "days_empty": 14,
    "empty_since": "2026-12-08",
-   "rate_today": 2000000,
+   "rate_today": 2033714,
    "next_checkin": null,
    "days_until_next": null,
    "occ_next30": 0.0
   },
   {
    "name": "Villa Kamaya No.3",
-   "days_empty": 13,
+   "days_empty": 14,
    "empty_since": "2026-12-08",
-   "rate_today": 2507893,
+   "rate_today": 2473450,
    "next_checkin": "2026-12-28",
-   "days_until_next": 7,
+   "days_until_next": 6,
    "occ_next30": 0.2
   },
   {
    "name": "Villa Nuravi Pererenan Beach",
-   "days_empty": 11,
+   "days_empty": 12,
    "empty_since": "2026-12-10",
-   "rate_today": 2250000,
+   "rate_today": 2683418,
    "next_checkin": "2026-12-26",
-   "days_until_next": 5,
+   "days_until_next": 4,
    "occ_next30": 0.5
   },
   {
    "name": "Waveside Apartment No.3 Seseh",
-   "days_empty": 8,
+   "days_empty": 9,
    "empty_since": "2026-12-13",
-   "rate_today": 632591,
+   "rate_today": 642279,
    "next_checkin": null,
    "days_until_next": null,
    "occ_next30": 0.0
   },
   {
    "name": "Localita Jimbaran",
-   "days_empty": 7,
+   "days_empty": 8,
    "empty_since": "2026-12-14",
    "rate_today": 2750000,
    "next_checkin": "2026-12-26",
-   "days_until_next": 5,
+   "days_until_next": 4,
    "occ_next30": 0.23
   },
   {
    "name": "Green Dream 3",
-   "days_empty": 6,
+   "days_empty": 7,
    "empty_since": "2026-12-15",
-   "rate_today": 1520317,
+   "rate_today": 1863831,
    "next_checkin": "2026-12-26",
-   "days_until_next": 5,
+   "days_until_next": 4,
    "occ_next30": 0.3
   },
   {
    "name": "Villa Askara D",
-   "days_empty": 2,
+   "days_empty": 3,
    "empty_since": "2026-12-19",
-   "rate_today": 860895,
-   "next_checkin": "2026-12-28",
-   "days_until_next": 7,
-   "occ_next30": 0.77
-  },
-  {
-   "name": "Green Dream 2",
-   "days_empty": 0,
-   "empty_since": "2026-12-21",
-   "rate_today": 1500000,
-   "next_checkin": null,
-   "days_until_next": null,
-   "occ_next30": 0.0
+   "rate_today": 999892,
+   "next_checkin": "2026-12-23",
+   "days_until_next": 1,
+   "occ_next30": 0.87
   },
   {
    "name": "Villa Nawasena",
-   "days_empty": 0,
+   "days_empty": 1,
    "empty_since": "2026-12-21",
-   "rate_today": 865609,
+   "rate_today": 877305,
    "next_checkin": "2026-12-25",
-   "days_until_next": 4,
-   "occ_next30": 0.63
+   "days_until_next": 3,
+   "occ_next30": 0.67
   },
   {
    "name": "Waveside Apartment No.2 Seseh",
-   "days_empty": 0,
+   "days_empty": 1,
    "empty_since": "2026-12-21",
-   "rate_today": 550000,
+   "rate_today": 602946,
    "next_checkin": null,
    "days_until_next": null,
    "occ_next30": 0.0
+  },
+  {
+   "name": "Jimbaran 2 BR",
+   "days_empty": 0,
+   "empty_since": "2026-12-22",
+   "rate_today": 1100000,
+   "next_checkin": null,
+   "days_until_next": null,
+   "occ_next30": 0.0
+  },
+  {
+   "name": "The Sunlit Loft : Modern 1BR Oasis in Pererenan",
+   "days_empty": 0,
+   "empty_since": "2026-12-22",
+   "rate_today": 878682,
+   "next_checkin": "2026-12-24",
+   "days_until_next": 2,
+   "occ_next30": 0.77
+  },
+  {
+   "name": "Villa Askara B",
+   "days_empty": 0,
+   "empty_since": "2026-12-22",
+   "rate_today": 967006,
+   "next_checkin": "2026-12-23",
+   "days_until_next": 1,
+   "occ_next30": 0.63
+  },
+  {
+   "name": "Villa Localita Rosa Cepaka",
+   "days_empty": 0,
+   "empty_since": "2026-12-22",
+   "rate_today": 2204113,
+   "next_checkin": "2026-12-29",
+   "days_until_next": 7,
+   "occ_next30": 0.33
+  },
+  {
+   "name": "Villa Ramanak",
+   "days_empty": 0,
+   "empty_since": "2026-12-22",
+   "rate_today": 1512152,
+   "next_checkin": "2027-01-01",
+   "days_until_next": 10,
+   "occ_next30": 0.6
+  },
+  {
+   "name": "Villa Vue Berawa",
+   "days_empty": 0,
+   "empty_since": "2026-12-22",
+   "rate_today": 1999612,
+   "next_checkin": "2026-12-25",
+   "days_until_next": 3,
+   "occ_next30": 0.3
   }
  ],
  "blocked_today": [
   {
    "name": "Villa Kito Jimbaran",
-   "rate_today": 4688237,
+   "rate_today": 5480595,
    "next_checkin": "2026-12-24"
   },
   {
    "name": "Villa Ellure Pearl",
-   "rate_today": 7486847,
+   "rate_today": 7699167,
    "next_checkin": null
   },
   {
    "name": "Villa Arakana Jimbaran",
-   "rate_today": 6651081,
+   "rate_today": 7286146,
    "next_checkin": null
   },
   {
-   "name": "Villa Amarae Cemagi",
-   "rate_today": 10973113,
-   "next_checkin": "2026-12-22"
-  },
-  {
    "name": "Duplex Berawa | 2 x 3BR Private Pool Villas",
-   "rate_today": 5842751,
+   "rate_today": 5868330,
    "next_checkin": null
   },
   {
@@ -201,12 +241,12 @@
   },
   {
    "name": "Jimbaran 1 BR No.1",
-   "rate_today": 892815,
+   "rate_today": 843161,
    "next_checkin": null
   },
   {
    "name": "Ellure Pearl Villa",
-   "rate_today": 2506135,
+   "rate_today": 2627544,
    "next_checkin": "2026-12-29"
   },
   {
@@ -223,21 +263,21 @@
    "status": "blocked"
   },
   {
-   "name": "Green Dream 2",
-   "occ_next30": 0.0,
-   "occ_last30": 0.93,
-   "status": "empty"
-  },
-  {
    "name": "Jimbaran 1 BR No.1",
    "occ_next30": 0.0,
    "occ_last30": 0.0,
    "status": "blocked"
   },
   {
+   "name": "Jimbaran 2 BR",
+   "occ_next30": 0.0,
+   "occ_last30": 0.5,
+   "status": "empty"
+  },
+  {
    "name": "Luméa 2 BR Villa - View, Pool, Sunset, Calm, Light",
    "occ_next30": 0.0,
-   "occ_last30": 0.57,
+   "occ_last30": 0.53,
    "status": "empty"
   },
   {
@@ -267,7 +307,7 @@
   {
    "name": "Waveside Apartment No.3 Seseh",
    "occ_next30": 0.0,
-   "occ_last30": 0.73,
+   "occ_last30": 0.7,
    "status": "empty"
   },
   {
@@ -277,32 +317,26 @@
    "status": "blocked"
   },
   {
-   "name": "Jimbaran 2 BR",
-   "occ_next30": 0.03,
-   "occ_last30": 0.5,
+   "name": "Villa Ellure Ash Jimbaran",
+   "occ_next30": 0.07,
+   "occ_last30": 0.03,
+   "status": "occupied"
+  },
+  {
+   "name": "Villa Luxfield No.2 Cemagi",
+   "occ_next30": 0.07,
+   "occ_last30": 0.27,
    "status": "occupied"
   },
   {
    "name": "Jimbaran 1 BR No.3",
    "occ_next30": 0.1,
-   "occ_last30": 0.33,
+   "occ_last30": 0.3,
    "status": "empty"
   },
   {
-   "name": "Villa Ellure Ash Jimbaran",
-   "occ_next30": 0.1,
-   "occ_last30": 0.0,
-   "status": "occupied"
-  },
-  {
-   "name": "Villa Luxfield No.2 Cemagi",
-   "occ_next30": 0.1,
-   "occ_last30": 0.23,
-   "status": "occupied"
-  },
-  {
    "name": "Villa Kamaya No.2",
-   "occ_next30": 0.17,
+   "occ_next30": 0.13,
    "occ_last30": 0.9,
    "status": "occupied"
   },
@@ -313,33 +347,33 @@
    "status": "empty"
   },
   {
-   "name": "Villa Kamaya No.3",
-   "occ_next30": 0.2,
-   "occ_last30": 0.4,
-   "status": "empty"
-  },
-  {
    "name": "Villa Studio 34",
-   "occ_next30": 0.2,
+   "occ_next30": 0.17,
    "occ_last30": 1.0,
    "status": "occupied"
   },
   {
-   "name": "Green Dream 1",
-   "occ_next30": 0.23,
-   "occ_last30": 0.87,
-   "status": "occupied"
+   "name": "Villa Kamaya No.3",
+   "occ_next30": 0.2,
+   "occ_last30": 0.37,
+   "status": "empty"
   },
   {
    "name": "Localita Jimbaran",
    "occ_next30": 0.23,
-   "occ_last30": 0.4,
+   "occ_last30": 0.37,
    "status": "empty"
+  },
+  {
+   "name": "Villa Localita GWK",
+   "occ_next30": 0.23,
+   "occ_last30": 0.13,
+   "status": "occupied"
   },
   {
    "name": "Ellure Ember Villa",
    "occ_next30": 0.27,
-   "occ_last30": 0.1,
+   "occ_last30": 0.07,
    "status": "empty"
   },
   {
@@ -355,28 +389,22 @@
    "status": "blocked"
   },
   {
-   "name": "Villa Localita GWK",
-   "occ_next30": 0.27,
-   "occ_last30": 0.1,
-   "status": "occupied"
-  },
-  {
-   "name": "Green Dream 3",
-   "occ_next30": 0.3,
-   "occ_last30": 0.8,
-   "status": "empty"
-  },
-  {
    "name": "Villa Askara A",
-   "occ_next30": 0.3,
+   "occ_next30": 0.27,
    "occ_last30": 0.7,
    "status": "occupied"
   },
   {
    "name": "Villa Avante Pererenan",
-   "occ_next30": 0.3,
+   "occ_next30": 0.27,
    "occ_last30": 0.9,
    "status": "occupied"
+  },
+  {
+   "name": "Green Dream 3",
+   "occ_next30": 0.3,
+   "occ_last30": 0.77,
+   "status": "empty"
   },
   {
    "name": "Villa Millie Umalas",
@@ -386,20 +414,26 @@
   },
   {
    "name": "Villa Vue Berawa",
-   "occ_next30": 0.33,
+   "occ_next30": 0.3,
    "occ_last30": 0.57,
-   "status": "occupied"
+   "status": "empty"
   },
   {
    "name": "Villa Askara C",
-   "occ_next30": 0.37,
+   "occ_next30": 0.33,
    "occ_last30": 0.9,
    "status": "occupied"
   },
   {
    "name": "Villa Localita Rosa Cepaka",
-   "occ_next30": 0.37,
+   "occ_next30": 0.33,
    "occ_last30": 1.0,
+   "status": "empty"
+  },
+  {
+   "name": "Jimbaran 1 BR No.2",
+   "occ_next30": 0.37,
+   "occ_last30": 0.2,
    "status": "occupied"
   }
  ],
@@ -411,15 +445,15 @@
    "status": "empty",
    "checkin_today": false,
    "checkout_today": false,
-   "occ_next7": 0.43,
+   "occ_next7": 0.57,
    "occ_next30": 0.47,
    "occ_last30": 0.1,
    "adr_last30": 2648103,
    "empty_since": "2026-11-29",
-   "days_empty": 22,
+   "days_empty": 23,
    "next_checkin": "2026-12-25",
-   "days_until_next": 4,
-   "rate_today": 2604736
+   "days_until_next": 3,
+   "rate_today": 2802844
   },
   {
    "id": "af35cac8-9b1c-48d1-bc3c-d24e349f2965",
@@ -431,7 +465,7 @@
    "occ_next7": 1.0,
    "occ_next30": 1.0,
    "occ_last30": 1.0,
-   "adr_last30": 984946,
+   "adr_last30": 983871,
    "checkout": "2027-02-07"
   },
   {
@@ -441,15 +475,15 @@
    "status": "empty",
    "checkin_today": false,
    "checkout_today": false,
-   "occ_next7": 0.29,
+   "occ_next7": 0.43,
    "occ_next30": 0.5,
-   "occ_last30": 0.63,
+   "occ_last30": 0.6,
    "adr_last30": 1848333,
    "empty_since": "2026-12-10",
-   "days_empty": 11,
+   "days_empty": 12,
    "next_checkin": "2026-12-26",
-   "days_until_next": 5,
-   "rate_today": 2250000
+   "days_until_next": 4,
+   "rate_today": 2683418
   },
   {
    "id": "bbf77f77-38a6-4a00-ac3f-666059d22ccf",
@@ -459,9 +493,9 @@
    "checkin_today": false,
    "checkout_today": false,
    "occ_next7": 1.0,
-   "occ_next30": 0.3,
+   "occ_next30": 0.27,
    "occ_last30": 0.9,
-   "adr_last30": 1759671,
+   "adr_last30": 1755281,
    "checkout": "2026-12-30"
   },
   {
@@ -469,12 +503,12 @@
    "name": "Villa Luxfield No.2 Cemagi",
    "bedrooms": 2,
    "status": "occupied",
-   "checkin_today": true,
-   "checkout_today": true,
-   "occ_next7": 0.43,
-   "occ_next30": 0.1,
-   "occ_last30": 0.23,
-   "adr_last30": 1776964,
+   "checkin_today": false,
+   "checkout_today": false,
+   "occ_next7": 0.29,
+   "occ_next30": 0.07,
+   "occ_last30": 0.27,
+   "adr_last30": 1811744,
    "checkout": "2026-12-24"
   },
   {
@@ -486,13 +520,13 @@
    "checkout_today": false,
    "occ_next7": 0.0,
    "occ_next30": 0.0,
-   "occ_last30": 0.73,
+   "occ_last30": 0.7,
    "adr_last30": 500000,
    "empty_since": "2026-12-13",
-   "days_empty": 8,
+   "days_empty": 9,
    "next_checkin": null,
    "days_until_next": null,
-   "rate_today": 632591
+   "rate_today": 642279
   },
   {
    "id": "3ad3383e-66bb-4156-8531-9734f6570e6e",
@@ -500,16 +534,16 @@
    "bedrooms": 1,
    "status": "empty",
    "checkin_today": false,
-   "checkout_today": true,
+   "checkout_today": false,
    "occ_next7": 0.0,
    "occ_next30": 0.0,
    "occ_last30": 0.83,
    "adr_last30": 535720,
    "empty_since": "2026-12-21",
-   "days_empty": 0,
+   "days_empty": 1,
    "next_checkin": null,
    "days_until_next": null,
-   "rate_today": 550000
+   "rate_today": 602946
   },
   {
    "id": "8c33c020-3653-4aa6-a65d-d4d44c40799a",
@@ -519,9 +553,9 @@
    "checkin_today": false,
    "checkout_today": false,
    "occ_next7": 1.0,
-   "occ_next30": 0.5,
-   "occ_last30": 0.77,
-   "adr_last30": 665213,
+   "occ_next30": 0.47,
+   "occ_last30": 0.8,
+   "adr_last30": 666980,
    "checkout": "2027-01-05"
   },
   {
@@ -545,23 +579,27 @@
    "checkin_today": false,
    "checkout_today": false,
    "occ_next7": 1.0,
-   "occ_next30": 0.87,
+   "occ_next30": 0.83,
    "occ_last30": 0.93,
-   "adr_last30": 2413480,
+   "adr_last30": 2424945,
    "checkout": "2027-01-16"
   },
   {
    "id": "47ee8378-63b0-4623-8a7c-8bc584cd7fe4",
    "name": "Villa Vue Berawa",
    "bedrooms": 3,
-   "status": "occupied",
+   "status": "empty",
    "checkin_today": false,
-   "checkout_today": false,
+   "checkout_today": true,
    "occ_next7": 0.57,
-   "occ_next30": 0.33,
+   "occ_next30": 0.3,
    "occ_last30": 0.57,
-   "adr_last30": 1968627,
-   "checkout": "2026-12-22"
+   "adr_last30": 1984314,
+   "empty_since": "2026-12-22",
+   "days_empty": 0,
+   "next_checkin": "2026-12-25",
+   "days_until_next": 3,
+   "rate_today": 1999612
   },
   {
    "id": "54c38949-9d09-479c-8d7e-2571a6adeebd",
@@ -575,10 +613,10 @@
    "occ_last30": 0.17,
    "adr_last30": 1572156,
    "empty_since": "2026-12-06",
-   "days_empty": 15,
+   "days_empty": 16,
    "next_checkin": "2026-12-29",
-   "days_until_next": 8,
-   "rate_today": 2000000
+   "days_until_next": 7,
+   "rate_today": 2254106
   },
   {
    "id": "07275a31-339c-4e1f-a9b0-566672a92c7a",
@@ -587,15 +625,15 @@
    "status": "blocked",
    "checkin_today": false,
    "checkout_today": false,
-   "occ_next7": 0.57,
+   "occ_next7": 0.71,
    "occ_next30": 0.6,
    "occ_last30": 0.0,
    "adr_last30": null,
    "empty_since": "2026-11-09",
-   "days_empty": 42,
+   "days_empty": 43,
    "next_checkin": "2026-12-24",
-   "days_until_next": 3,
-   "rate_today": 4688237
+   "days_until_next": 2,
+   "rate_today": 5480595
   },
   {
    "id": "f927f500-c061-4098-bf63-5d1c370405cf",
@@ -609,7 +647,7 @@
    "occ_last30": 0.03,
    "adr_last30": 1137453,
    "empty_since": "2026-12-03",
-   "days_empty": 18,
+   "days_empty": 19,
    "next_checkin": null,
    "days_until_next": null,
    "rate_today": 1300000
@@ -619,12 +657,12 @@
    "name": "Villa Ellure Ash Jimbaran",
    "bedrooms": 4,
    "status": "occupied",
-   "checkin_today": true,
+   "checkin_today": false,
    "checkout_today": false,
-   "occ_next7": 0.29,
-   "occ_next30": 0.1,
-   "occ_last30": 0.0,
-   "adr_last30": null,
+   "occ_next7": 0.14,
+   "occ_next30": 0.07,
+   "occ_last30": 0.03,
+   "adr_last30": 2274906,
    "checkout": "2026-12-23"
   },
   {
@@ -642,7 +680,7 @@
    "days_empty": null,
    "next_checkin": null,
    "days_until_next": null,
-   "rate_today": 7486847
+   "rate_today": 7699167
   },
   {
    "id": "97dbbf61-3663-4447-823f-3cfdb21f19a2",
@@ -652,8 +690,8 @@
    "checkin_today": false,
    "checkout_today": false,
    "occ_next7": 1.0,
-   "occ_next30": 0.73,
-   "occ_last30": 0.93,
+   "occ_next30": 0.7,
+   "occ_last30": 0.97,
    "adr_last30": 2000000,
    "checkout": "2026-12-23"
   },
@@ -672,7 +710,7 @@
    "days_empty": null,
    "next_checkin": null,
    "days_until_next": null,
-   "rate_today": 6651081
+   "rate_today": 7286146
   },
   {
    "id": "442adb90-b7c0-4e98-b336-562d4e968e68",
@@ -681,32 +719,28 @@
    "status": "empty",
    "checkin_today": false,
    "checkout_today": false,
-   "occ_next7": 0.29,
+   "occ_next7": 0.43,
    "occ_next30": 0.3,
-   "occ_last30": 0.8,
+   "occ_last30": 0.77,
    "adr_last30": 1666667,
    "empty_since": "2026-12-15",
-   "days_empty": 6,
+   "days_empty": 7,
    "next_checkin": "2026-12-26",
-   "days_until_next": 5,
-   "rate_today": 1520317
+   "days_until_next": 4,
+   "rate_today": 1863831
   },
   {
    "id": "fa34828c-caad-4ad7-a440-71bf6a06f1fd",
    "name": "Villa Amarae Cemagi",
    "bedrooms": 4,
-   "status": "blocked",
-   "checkin_today": false,
+   "status": "occupied",
+   "checkin_today": true,
    "checkout_today": false,
-   "occ_next7": 0.86,
+   "occ_next7": 1.0,
    "occ_next30": 0.87,
    "occ_last30": 0.0,
    "adr_last30": null,
-   "empty_since": null,
-   "days_empty": null,
-   "next_checkin": "2026-12-22",
-   "days_until_next": 1,
-   "rate_today": 10973113
+   "checkout": "2027-01-17"
   },
   {
    "id": "45978765-ce48-42f6-9016-66773e2be28b",
@@ -716,9 +750,9 @@
    "checkin_today": false,
    "checkout_today": false,
    "occ_next7": 1.0,
-   "occ_next30": 0.8,
+   "occ_next30": 0.77,
    "occ_last30": 1.0,
-   "adr_last30": 1233154,
+   "adr_last30": 1242652,
    "checkout": "2027-01-14"
   },
   {
@@ -728,41 +762,41 @@
    "status": "occupied",
    "checkin_today": false,
    "checkout_today": false,
-   "occ_next7": 1.0,
-   "occ_next30": 0.23,
+   "occ_next7": 0.86,
+   "occ_next30": 0.4,
    "occ_last30": 0.87,
-   "adr_last30": 1637633,
+   "adr_last30": 1646141,
    "checkout": "2026-12-28"
   },
   {
    "id": "1f7f915b-f23e-49a8-886e-b727ca165b09",
    "name": "Green Dream 2",
    "bedrooms": 2,
-   "status": "empty",
-   "checkin_today": false,
-   "checkout_today": true,
-   "occ_next7": 0.0,
-   "occ_next30": 0.0,
-   "occ_last30": 0.93,
-   "adr_last30": 1532803,
-   "empty_since": "2026-12-21",
-   "days_empty": 0,
-   "next_checkin": null,
-   "days_until_next": null,
-   "rate_today": 1500000
+   "status": "occupied",
+   "checkin_today": true,
+   "checkout_today": false,
+   "occ_next7": 1.0,
+   "occ_next30": 0.4,
+   "occ_last30": 0.9,
+   "adr_last30": 1520494,
+   "checkout": "2027-01-03"
   },
   {
    "id": "fd21bff2-14cf-4c5f-90a7-32f6d6d0d278",
    "name": "Villa Localita Rosa Cepaka",
    "bedrooms": 3,
-   "status": "occupied",
+   "status": "empty",
    "checkin_today": false,
-   "checkout_today": false,
-   "occ_next7": 0.14,
-   "occ_next30": 0.37,
+   "checkout_today": true,
+   "occ_next7": 0.0,
+   "occ_next30": 0.33,
    "occ_last30": 1.0,
-   "adr_last30": 2499871,
-   "checkout": "2026-12-22"
+   "adr_last30": 2503226,
+   "empty_since": "2026-12-22",
+   "days_empty": 0,
+   "next_checkin": "2026-12-29",
+   "days_until_next": 7,
+   "rate_today": 2204113
   },
   {
    "id": "a4ff6b78-77da-4ec6-bdd7-9775169dd93e",
@@ -776,22 +810,22 @@
    "occ_last30": 0.27,
    "adr_last30": 1176698,
    "empty_since": "2026-12-06",
-   "days_empty": 15,
+   "days_empty": 16,
    "next_checkin": "2026-12-23",
-   "days_until_next": 2,
-   "rate_today": 1387817
+   "days_until_next": 1,
+   "rate_today": 1376244
   },
   {
    "id": "ae11fcd7-91dc-45d7-814f-f5ba5caebdfc",
    "name": "Villa Paige Cemagi",
    "bedrooms": 4,
    "status": "occupied",
-   "checkin_today": true,
+   "checkin_today": false,
    "checkout_today": false,
    "occ_next7": 1.0,
-   "occ_next30": 0.73,
+   "occ_next30": 0.7,
    "occ_last30": 0.73,
-   "adr_last30": 5000000,
+   "adr_last30": 5029573,
    "checkout": "2027-01-12"
   },
   {
@@ -801,14 +835,14 @@
    "status": "empty",
    "checkin_today": false,
    "checkout_today": false,
-   "occ_next7": 0.29,
+   "occ_next7": 0.43,
    "occ_next30": 0.23,
-   "occ_last30": 0.4,
-   "adr_last30": 2328252,
+   "occ_last30": 0.37,
+   "adr_last30": 2334600,
    "empty_since": "2026-12-14",
-   "days_empty": 7,
+   "days_empty": 8,
    "next_checkin": "2026-12-26",
-   "days_until_next": 5,
+   "days_until_next": 4,
    "rate_today": 2750000
   },
   {
@@ -819,9 +853,9 @@
    "checkin_today": false,
    "checkout_today": false,
    "occ_next7": 1.0,
-   "occ_next30": 0.6,
+   "occ_next30": 0.57,
    "occ_last30": 1.0,
-   "adr_last30": 1759000,
+   "adr_last30": 1760168,
    "checkout": "2026-12-26"
   },
   {
@@ -831,9 +865,9 @@
    "status": "occupied",
    "checkin_today": false,
    "checkout_today": false,
-   "occ_next7": 0.57,
-   "occ_next30": 0.27,
-   "occ_last30": 0.1,
+   "occ_next7": 0.43,
+   "occ_next30": 0.23,
+   "occ_last30": 0.13,
    "adr_last30": 2056229,
    "checkout": "2026-12-25"
   },
@@ -852,7 +886,7 @@
    "days_empty": null,
    "next_checkin": null,
    "days_until_next": null,
-   "rate_today": 5842751
+   "rate_today": 5868330
   },
   {
    "id": "dac843ea-d229-47a1-9a43-a58c5ee4dd0b",
@@ -863,13 +897,13 @@
    "checkout_today": false,
    "occ_next7": 0.0,
    "occ_next30": 0.0,
-   "occ_last30": 0.57,
+   "occ_last30": 0.53,
    "adr_last30": 2300000,
    "empty_since": "2026-12-08",
-   "days_empty": 13,
+   "days_empty": 14,
    "next_checkin": null,
    "days_until_next": null,
-   "rate_today": 2000000
+   "rate_today": 2033714
   },
   {
    "id": "df24e473-14ac-4ba9-966e-146beda06d12",
@@ -877,15 +911,15 @@
    "bedrooms": 1,
    "status": "blocked",
    "checkin_today": false,
-   "checkout_today": true,
-   "occ_next7": 0.57,
+   "checkout_today": false,
+   "occ_next7": 0.71,
    "occ_next30": 0.27,
    "occ_last30": 0.17,
    "adr_last30": 562072,
    "empty_since": "2026-12-21",
-   "days_empty": 0,
+   "days_empty": 1,
    "next_checkin": "2026-12-24",
-   "days_until_next": 3,
+   "days_until_next": 2,
    "rate_today": 650000
   },
   {
@@ -897,12 +931,12 @@
    "checkout_today": false,
    "occ_next7": 0.43,
    "occ_next30": 0.1,
-   "occ_last30": 0.33,
-   "adr_last30": 631824,
+   "occ_last30": 0.3,
+   "adr_last30": 629805,
    "empty_since": "2026-12-02",
-   "days_empty": 19,
+   "days_empty": 20,
    "next_checkin": "2026-12-23",
-   "days_until_next": 2,
+   "days_until_next": 1,
    "rate_today": 650000
   },
   {
@@ -920,7 +954,7 @@
    "days_empty": null,
    "next_checkin": null,
    "days_until_next": null,
-   "rate_today": 892815
+   "rate_today": 843161
   },
   {
    "id": "887f650d-e194-4850-bc10-a67b8f2d8558",
@@ -930,23 +964,27 @@
    "checkin_today": false,
    "checkout_today": false,
    "occ_next7": 1.0,
-   "occ_next30": 0.4,
-   "occ_last30": 0.17,
-   "adr_last30": 696696,
+   "occ_next30": 0.37,
+   "occ_last30": 0.2,
+   "adr_last30": 702890,
    "checkout": "2026-12-31"
   },
   {
    "id": "a57ab9ba-ea3e-469e-aa67-c022822baa03",
    "name": "Jimbaran 2 BR",
    "bedrooms": 2,
-   "status": "occupied",
+   "status": "empty",
    "checkin_today": false,
-   "checkout_today": false,
-   "occ_next7": 0.14,
-   "occ_next30": 0.03,
+   "checkout_today": true,
+   "occ_next7": 0.0,
+   "occ_next30": 0.0,
    "occ_last30": 0.5,
-   "adr_last30": 1302507,
-   "checkout": "2026-12-22"
+   "adr_last30": 1315384,
+   "empty_since": "2026-12-22",
+   "days_empty": 0,
+   "next_checkin": null,
+   "days_until_next": null,
+   "rate_today": 1100000
   },
   {
    "id": "d51b47ad-e0ae-4eb0-a4b3-0b8b0afd4cb4",
@@ -956,9 +994,9 @@
    "checkin_today": false,
    "checkout_today": false,
    "occ_next7": 1.0,
-   "occ_next30": 0.3,
+   "occ_next30": 0.27,
    "occ_last30": 0.7,
-   "adr_last30": 1141991,
+   "adr_last30": 1118396,
    "checkout": "2026-12-30"
   },
   {
@@ -969,35 +1007,39 @@
    "checkin_today": false,
    "checkout_today": false,
    "occ_next7": 1.0,
-   "occ_next30": 0.73,
+   "occ_next30": 0.7,
    "occ_last30": 1.0,
-   "adr_last30": 2092117,
+   "adr_last30": 2096796,
    "checkout": "2027-01-12"
   },
   {
    "id": "596afc71-25cd-4747-85f5-e8f6883c7d53",
    "name": "Villa Askara B",
    "bedrooms": 1,
-   "status": "occupied",
+   "status": "empty",
    "checkin_today": false,
-   "checkout_today": false,
-   "occ_next7": 0.71,
-   "occ_next30": 0.67,
+   "checkout_today": true,
+   "occ_next7": 0.57,
+   "occ_next30": 0.63,
    "occ_last30": 0.77,
-   "adr_last30": 928544,
-   "checkout": "2026-12-22"
+   "adr_last30": 917826,
+   "empty_since": "2026-12-22",
+   "days_empty": 0,
+   "next_checkin": "2026-12-23",
+   "days_until_next": 1,
+   "rate_today": 967006
   },
   {
    "id": "8da3d9e9-c6fd-401f-8827-448e07a90bde",
    "name": "Villa Askara C",
    "bedrooms": 1,
    "status": "occupied",
-   "checkin_today": true,
-   "checkout_today": true,
+   "checkin_today": false,
+   "checkout_today": false,
    "occ_next7": 1.0,
-   "occ_next30": 0.37,
+   "occ_next30": 0.33,
    "occ_last30": 0.9,
-   "adr_last30": 856345,
+   "adr_last30": 853860,
    "checkout": "2026-12-24"
   },
   {
@@ -1007,15 +1049,15 @@
    "status": "empty",
    "checkin_today": false,
    "checkout_today": false,
-   "occ_next7": 0.0,
-   "occ_next30": 0.77,
+   "occ_next7": 0.43,
+   "occ_next30": 0.87,
    "occ_last30": 0.37,
    "adr_last30": 1284130,
    "empty_since": "2026-12-19",
-   "days_empty": 2,
-   "next_checkin": "2026-12-28",
-   "days_until_next": 7,
-   "rate_today": 860895
+   "days_empty": 3,
+   "next_checkin": "2026-12-23",
+   "days_until_next": 1,
+   "rate_today": 999892
   },
   {
    "id": "4211388d-171c-43d1-8853-8c51049d060c",
@@ -1029,10 +1071,10 @@
    "occ_last30": 0.23,
    "adr_last30": 2173142,
    "empty_since": "2026-12-04",
-   "days_empty": 17,
+   "days_empty": 18,
    "next_checkin": "2026-12-29",
-   "days_until_next": 8,
-   "rate_today": 2506135
+   "days_until_next": 7,
+   "rate_today": 2627544
   },
   {
    "id": "fbf9049b-b33d-45f5-98d6-c3262cb18a4d",
@@ -1041,10 +1083,10 @@
    "status": "occupied",
    "checkin_today": false,
    "checkout_today": false,
-   "occ_next7": 0.71,
-   "occ_next30": 0.17,
+   "occ_next7": 0.57,
+   "occ_next30": 0.13,
    "occ_last30": 0.9,
-   "adr_last30": 2148337,
+   "adr_last30": 2174169,
    "checkout": "2026-12-26"
   },
   {
@@ -1059,9 +1101,9 @@
    "occ_last30": 0.13,
    "adr_last30": 4289215,
    "empty_since": "2026-12-19",
-   "days_empty": 2,
+   "days_empty": 3,
    "next_checkin": "2026-12-24",
-   "days_until_next": 3,
+   "days_until_next": 2,
    "rate_today": 2500000
   },
   {
@@ -1073,13 +1115,13 @@
    "checkout_today": false,
    "occ_next7": 0.43,
    "occ_next30": 0.27,
-   "occ_last30": 0.1,
-   "adr_last30": 1440808,
+   "occ_last30": 0.07,
+   "adr_last30": 1365283,
    "empty_since": "2026-12-07",
-   "days_empty": 14,
+   "days_empty": 15,
    "next_checkin": "2026-12-25",
-   "days_until_next": 4,
-   "rate_today": 1583060
+   "days_until_next": 3,
+   "rate_today": 1671448
   },
   {
    "id": "07ce487f-d05e-442e-b233-dcc256058724",
@@ -1088,50 +1130,58 @@
    "status": "occupied",
    "checkin_today": false,
    "checkout_today": false,
-   "occ_next7": 0.86,
-   "occ_next30": 0.2,
+   "occ_next7": 0.71,
+   "occ_next30": 0.17,
    "occ_last30": 1.0,
-   "adr_last30": 1194222,
+   "adr_last30": 1188333,
    "checkout": "2026-12-27"
   },
   {
    "id": "74a6fc61-14b6-4044-8f88-779c5a0424df",
    "name": "Villa Ramanak",
    "bedrooms": 2,
-   "status": "occupied",
+   "status": "empty",
    "checkin_today": false,
-   "checkout_today": false,
-   "occ_next7": 0.14,
+   "checkout_today": true,
+   "occ_next7": 0.0,
    "occ_next30": 0.6,
    "occ_last30": 1.0,
    "adr_last30": 1744186,
-   "checkout": "2026-12-22"
+   "empty_since": "2026-12-22",
+   "days_empty": 0,
+   "next_checkin": "2027-01-01",
+   "days_until_next": 10,
+   "rate_today": 1512152
   },
   {
    "id": "4ca3db8f-11dd-4d73-ad43-5c033dbcc85e",
    "name": "Villa Arkas",
    "bedrooms": 4,
    "status": "occupied",
-   "checkin_today": true,
+   "checkin_today": false,
    "checkout_today": false,
    "occ_next7": 0.86,
    "occ_next30": 0.67,
-   "occ_last30": 0.0,
-   "adr_last30": null,
+   "occ_last30": 0.03,
+   "adr_last30": 3512492,
    "checkout": "2026-12-23"
   },
   {
    "id": "964755f2-8adc-484d-b102-b1ecbd37b3dd",
    "name": "The Sunlit Loft : Modern 1BR Oasis in Pererenan",
    "bedrooms": 1,
-   "status": "occupied",
+   "status": "empty",
    "checkin_today": false,
-   "checkout_today": false,
+   "checkout_today": true,
    "occ_next7": 0.71,
    "occ_next30": 0.77,
    "occ_last30": 0.37,
-   "adr_last30": 611815,
-   "checkout": "2026-12-22"
+   "adr_last30": 606175,
+   "empty_since": "2026-12-22",
+   "days_empty": 0,
+   "next_checkin": "2026-12-24",
+   "days_until_next": 2,
+   "rate_today": 878682
   },
   {
    "id": "84a49e3d-1d75-4044-abc3-691675433275",
@@ -1140,15 +1190,15 @@
    "status": "empty",
    "checkin_today": false,
    "checkout_today": false,
-   "occ_next7": 0.0,
+   "occ_next7": 0.14,
    "occ_next30": 0.2,
-   "occ_last30": 0.4,
-   "adr_last30": 1716315,
+   "occ_last30": 0.37,
+   "adr_last30": 1705980,
    "empty_since": "2026-12-08",
-   "days_empty": 13,
+   "days_empty": 14,
    "next_checkin": "2026-12-28",
-   "days_until_next": 7,
-   "rate_today": 2507893
+   "days_until_next": 6,
+   "rate_today": 2473450
   },
   {
    "id": "505d296a-96b6-414f-be34-ecb316ed2971",
@@ -1156,16 +1206,16 @@
    "bedrooms": 1,
    "status": "empty",
    "checkin_today": false,
-   "checkout_today": true,
-   "occ_next7": 0.43,
-   "occ_next30": 0.63,
-   "occ_last30": 0.53,
-   "adr_last30": 719165,
+   "checkout_today": false,
+   "occ_next7": 0.57,
+   "occ_next30": 0.67,
+   "occ_last30": 0.5,
+   "adr_last30": 717018,
    "empty_since": "2026-12-21",
-   "days_empty": 0,
+   "days_empty": 1,
    "next_checkin": "2026-12-25",
-   "days_until_next": 4,
-   "rate_today": 865609
+   "days_until_next": 3,
+   "rate_today": 877305
   },
   {
    "id": "9122d34d-cfdb-467f-9c41-82ce673e2eb0",
@@ -1175,8 +1225,8 @@
    "checkin_today": false,
    "checkout_today": false,
    "occ_next7": 1.0,
-   "occ_next30": 0.43,
-   "occ_last30": 0.03,
+   "occ_next30": 0.4,
+   "occ_last30": 0.07,
    "adr_last30": 2857143,
    "checkout": "2027-01-03"
   }
