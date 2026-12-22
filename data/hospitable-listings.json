@@ -1,0 +1,19 @@
+{
+ "_about": "Which Hospitable listings count as live villas in the widget. Read automatically by scripts/build_hospitable_summary.py; edit this file (not the widget) to change what is counted.",
+ "auto_exclude_parent_listings": true,
+ "auto_exclude_no_bookings": true,
+ "merge": {
+  "_about": "primary listing id -> duplicate listing ids of the SAME physical villa; their bookings are counted on the primary",
+  "4211388d-171c-43d1-8853-8c51049d060c": ["4e47978b-7048-49ad-b184-98f1f05a98f7"],
+  "00ff32f0-3063-4a4b-93b0-06c207930b0e": ["2e419c48-506f-4f76-a2a6-9be5c7bdf3de"],
+  "76786161-a242-45e2-bbd7-c38977650885": ["f927f500-c061-4098-bf63-5d1c370405cf"]
+ },
+ "exclude": {
+  "_about": "listing id -> reason; never counted",
+  "0fd427d2-dfc4-482f-a035-5a99486ba8a8": "no bookings, blocked",
+  "67e0473c-9bf6-4769-bfd2-83f334c2c9c6": "no bookings, blocked"
+ },
+ "always_include": {
+  "_about": "listing id -> reason; counted even if an auto rule would drop it (e.g. a newly launched villa)"
+ }
+}

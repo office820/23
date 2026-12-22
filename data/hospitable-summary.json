@@ -1,26 +1,26 @@
 {
- "updated_at": "2026-12-22T06:40:19Z",
+ "updated_at": "2026-12-22T06:54:20Z",
  "date": "2026-12-22",
  "currency": "IDR",
  "kpis": {
-  "villas": 52,
+  "villas": 46,
   "occupied_today": 23,
-  "empty_today": 20,
-  "blocked_today": 9,
-  "occupancy_today": 0.442,
-  "occupancy_next7": 0.53,
-  "occupancy_next30": 0.37,
-  "occupancy_last30": 0.501,
+  "empty_today": 19,
+  "blocked_today": 4,
+  "occupancy_today": 0.5,
+  "occupancy_next7": 0.599,
+  "occupancy_next30": 0.418,
+  "occupancy_last30": 0.566,
   "adr_last30": 1651197,
-  "revpar_last30": 826657,
+  "revpar_last30": 934482,
   "revenue_last30": 1289585219,
   "revenue_on_books_next30": 1524495865,
   "checkins_today": 2,
   "checkouts_today": 6,
   "new_bookings_24h": 4,
-  "low_volume_count": 30,
-  "avg_rate_empty_today": 1465961,
-  "unsold_value_today": 29319217
+  "low_volume_count": 24,
+  "avg_rate_empty_today": 1474696,
+  "unsold_value_today": 28019217
  },
  "empty_today": [
   {
@@ -40,15 +40,6 @@
    "next_checkin": "2026-12-23",
    "days_until_next": 1,
    "occ_next30": 0.1
-  },
-  {
-   "name": "Villa Ellure Ember Jimbaran",
-   "days_empty": 19,
-   "empty_since": "2026-12-03",
-   "rate_today": 1300000,
-   "next_checkin": null,
-   "days_until_next": null,
-   "occ_next30": 0.0
   },
   {
    "name": "Villa Localita Azul Cepaka",
@@ -211,16 +202,6 @@
    "next_checkin": "2026-12-24"
   },
   {
-   "name": "Villa Ellure Pearl",
-   "rate_today": 7699167,
-   "next_checkin": null
-  },
-  {
-   "name": "Villa Arakana Jimbaran",
-   "rate_today": 7286146,
-   "next_checkin": null
-  },
-  {
    "name": "Green Dream 3",
    "rate_today": 1897732,
    "next_checkin": "2026-12-26"
@@ -231,39 +212,12 @@
    "next_checkin": "2026-12-29"
   },
   {
-   "name": "Duplex Berawa | 2 x 3BR Private Pool Villas",
-   "rate_today": 5868330,
-   "next_checkin": null
-  },
-  {
-   "name": "Jimbaran 1 BR No.1",
-   "rate_today": 843161,
-   "next_checkin": null
-  },
-  {
    "name": "Ellure Pearl Villa",
    "rate_today": 2460433,
    "next_checkin": "2026-12-29"
-  },
-  {
-   "name": "Ellure Ash Villa",
-   "rate_today": 2500000,
-   "next_checkin": "2026-12-24"
   }
  ],
  "low_volume": [
-  {
-   "name": "Duplex Berawa | 2 x 3BR Private Pool Villas",
-   "occ_next30": 0.0,
-   "occ_last30": 0.0,
-   "status": "blocked"
-  },
-  {
-   "name": "Jimbaran 1 BR No.1",
-   "occ_next30": 0.0,
-   "occ_last30": 0.0,
-   "status": "blocked"
-  },
   {
    "name": "Jimbaran 2 BR",
    "occ_next30": 0.0,
@@ -275,24 +229,6 @@
    "occ_next30": 0.0,
    "occ_last30": 0.53,
    "status": "empty"
-  },
-  {
-   "name": "Villa Arakana Jimbaran",
-   "occ_next30": 0.0,
-   "occ_last30": 0.0,
-   "status": "blocked"
-  },
-  {
-   "name": "Villa Ellure Ember Jimbaran",
-   "occ_next30": 0.0,
-   "occ_last30": 0.03,
-   "status": "empty"
-  },
-  {
-   "name": "Villa Ellure Pearl",
-   "occ_next30": 0.0,
-   "occ_last30": 0.0,
-   "status": "blocked"
   },
   {
    "name": "Waveside Apartment No.2 Seseh",
@@ -307,21 +243,15 @@
    "status": "empty"
   },
   {
-   "name": "Ellure Ash Villa",
-   "occ_next30": 0.03,
-   "occ_last30": 0.13,
-   "status": "blocked"
-  },
-  {
-   "name": "Villa Ellure Ash Jimbaran",
-   "occ_next30": 0.07,
-   "occ_last30": 0.03,
-   "status": "occupied"
-  },
-  {
    "name": "Villa Luxfield No.2 Cemagi",
    "occ_next30": 0.07,
    "occ_last30": 0.27,
+   "status": "occupied"
+  },
+  {
+   "name": "Ellure Ash Villa",
+   "occ_next30": 0.1,
+   "occ_last30": 0.17,
    "status": "occupied"
   },
   {
@@ -369,7 +299,7 @@
   {
    "name": "Ellure Ember Villa",
    "occ_next30": 0.27,
-   "occ_last30": 0.07,
+   "occ_last30": 0.1,
    "status": "empty"
   },
   {
@@ -632,53 +562,6 @@
    "rate_today": 5480595
   },
   {
-   "id": "f927f500-c061-4098-bf63-5d1c370405cf",
-   "name": "Villa Ellure Ember Jimbaran",
-   "bedrooms": 2,
-   "status": "empty",
-   "checkin_today": false,
-   "checkout_today": false,
-   "occ_next7": 0.0,
-   "occ_next30": 0.0,
-   "occ_last30": 0.03,
-   "adr_last30": 1137453,
-   "empty_since": "2026-12-03",
-   "days_empty": 19,
-   "next_checkin": null,
-   "days_until_next": null,
-   "rate_today": 1300000
-  },
-  {
-   "id": "2e419c48-506f-4f76-a2a6-9be5c7bdf3de",
-   "name": "Villa Ellure Ash Jimbaran",
-   "bedrooms": 4,
-   "status": "occupied",
-   "checkin_today": false,
-   "checkout_today": false,
-   "occ_next7": 0.14,
-   "occ_next30": 0.07,
-   "occ_last30": 0.03,
-   "adr_last30": 2274906,
-   "checkout": "2026-12-23"
-  },
-  {
-   "id": "4e47978b-7048-49ad-b184-98f1f05a98f7",
-   "name": "Villa Ellure Pearl",
-   "bedrooms": 3,
-   "status": "blocked",
-   "checkin_today": false,
-   "checkout_today": false,
-   "occ_next7": 0.0,
-   "occ_next30": 0.0,
-   "occ_last30": 0.0,
-   "adr_last30": null,
-   "empty_since": null,
-   "days_empty": null,
-   "next_checkin": null,
-   "days_until_next": null,
-   "rate_today": 7699167
-  },
-  {
    "id": "97dbbf61-3663-4447-823f-3cfdb21f19a2",
    "name": "Green Aura Umalas",
    "bedrooms": 2,
@@ -690,23 +573,6 @@
    "occ_last30": 0.97,
    "adr_last30": 2000000,
    "checkout": "2026-12-23"
-  },
-  {
-   "id": "0fd427d2-dfc4-482f-a035-5a99486ba8a8",
-   "name": "Villa Arakana Jimbaran",
-   "bedrooms": 4,
-   "status": "blocked",
-   "checkin_today": false,
-   "checkout_today": false,
-   "occ_next7": 0.0,
-   "occ_next30": 0.0,
-   "occ_last30": 0.0,
-   "adr_last30": null,
-   "empty_since": null,
-   "days_empty": null,
-   "next_checkin": null,
-   "days_until_next": null,
-   "rate_today": 7286146
   },
   {
    "id": "442adb90-b7c0-4e98-b336-562d4e968e68",
@@ -868,23 +734,6 @@
    "checkout": "2026-12-25"
   },
   {
-   "id": "873cba56-7f1d-4cc7-88c5-b9c6ec829281",
-   "name": "Duplex Berawa | 2 x 3BR Private Pool Villas",
-   "bedrooms": 6,
-   "status": "blocked",
-   "checkin_today": false,
-   "checkout_today": false,
-   "occ_next7": 0.0,
-   "occ_next30": 0.0,
-   "occ_last30": 0.0,
-   "adr_last30": null,
-   "empty_since": null,
-   "days_empty": null,
-   "next_checkin": null,
-   "days_until_next": null,
-   "rate_today": 5868330
-  },
-  {
    "id": "dac843ea-d229-47a1-9a43-a58c5ee4dd0b",
    "name": "Luméa 2 BR Villa - View, Pool, Sunset, Calm, Light",
    "bedrooms": 2,
@@ -934,23 +783,6 @@
    "next_checkin": "2026-12-23",
    "days_until_next": 1,
    "rate_today": 650000
-  },
-  {
-   "id": "67e0473c-9bf6-4769-bfd2-83f334c2c9c6",
-   "name": "Jimbaran 1 BR No.1",
-   "bedrooms": 1,
-   "status": "blocked",
-   "checkin_today": false,
-   "checkout_today": false,
-   "occ_next7": 0.0,
-   "occ_next30": 0.0,
-   "occ_last30": 0.0,
-   "adr_last30": null,
-   "empty_since": null,
-   "days_empty": null,
-   "next_checkin": null,
-   "days_until_next": null,
-   "rate_today": 843161
   },
   {
    "id": "887f650d-e194-4850-bc10-a67b8f2d8558",
@@ -1089,18 +921,14 @@
    "id": "00ff32f0-3063-4a4b-93b0-06c207930b0e",
    "name": "Ellure Ash Villa",
    "bedrooms": 4,
-   "status": "blocked",
+   "status": "occupied",
    "checkin_today": false,
    "checkout_today": false,
-   "occ_next7": 0.14,
-   "occ_next30": 0.03,
-   "occ_last30": 0.13,
-   "adr_last30": 4289215,
-   "empty_since": "2026-12-19",
-   "days_empty": 3,
-   "next_checkin": "2026-12-24",
-   "days_until_next": 2,
-   "rate_today": 2500000
+   "occ_next7": 0.29,
+   "occ_next30": 0.1,
+   "occ_last30": 0.17,
+   "adr_last30": 3886353,
+   "checkout": "2026-12-23"
   },
   {
    "id": "76786161-a242-45e2-bbd7-c38977650885",
@@ -1111,8 +939,8 @@
    "checkout_today": false,
    "occ_next7": 0.43,
    "occ_next30": 0.27,
-   "occ_last30": 0.07,
-   "adr_last30": 1365283,
+   "occ_last30": 0.1,
+   "adr_last30": 1289340,
    "empty_since": "2026-12-07",
    "days_empty": 15,
    "next_checkin": "2026-12-25",
@@ -1225,6 +1053,38 @@
    "occ_last30": 0.07,
    "adr_last30": 2857143,
    "checkout": "2027-01-03"
+  }
+ ],
+ "excluded_listings": [
+  {
+   "id": "4e47978b-7048-49ad-b184-98f1f05a98f7",
+   "name": "Villa Ellure Pearl",
+   "reason": "duplicate listing of Ellure Pearl Villa"
+  },
+  {
+   "id": "2e419c48-506f-4f76-a2a6-9be5c7bdf3de",
+   "name": "Villa Ellure Ash Jimbaran",
+   "reason": "duplicate listing of Ellure Ash Villa"
+  },
+  {
+   "id": "f927f500-c061-4098-bf63-5d1c370405cf",
+   "name": "Villa Ellure Ember Jimbaran",
+   "reason": "duplicate listing of Ellure Ember Villa"
+  },
+  {
+   "id": "0fd427d2-dfc4-482f-a035-5a99486ba8a8",
+   "name": "Villa Arakana Jimbaran",
+   "reason": "no bookings, blocked"
+  },
+  {
+   "id": "67e0473c-9bf6-4769-bfd2-83f334c2c9c6",
+   "name": "Jimbaran 1 BR No.1",
+   "reason": "no bookings, blocked"
+  },
+  {
+   "id": "873cba56-7f1d-4cc7-88c5-b9c6ec829281",
+   "name": "Duplex Berawa | 2 x 3BR Private Pool Villas",
+   "reason": "combined listing of villas already counted"
   }
  ]
 }

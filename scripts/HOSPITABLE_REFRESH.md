@@ -12,4 +12,6 @@ The steps a Claude session follows, using the Hospitable connector:
    * a blocked file: `[ids whose status.available is false]`
 5. **Final pass**: run the script again with `--rates RATES --blocked BLOCKED`, then commit `data/hospitable-summary.json` with the message "Update Hospitable summary" and push it to the branch the widget reads.
 
+**Live listings**: the script reads `data/hospitable-listings.json` automatically. It merges duplicate listings of the same villa, drops combined parent listings and listings with no bookings, and applies the manual exclude/always-include lists. Edit that file to change which villas count; the widget needs no change.
+
 "Today" means the current date in Bali (UTC+8). Rates are in IDR.

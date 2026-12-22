@@ -9,6 +9,8 @@ Inputs are raw JSON responses from the Hospitable MCP tools:
                           villas that are empty today (from get-property-calendar)
   --blocked FILE          optional [property_id, ...] closed/blocked today
   --today YYYY-MM-DD      defaults to today in Bali (UTC+8)
+  --listings FILE         which listings count as live villas (merge duplicates,
+                          exclude inactive); default data/hospitable-listings.json
 """
 import argparse, datetime as dt, json, sys
 
@@ -34,6 +36,7 @@ def main():
     ap.add_argument("--rates")
     ap.add_argument("--blocked")
     ap.add_argument("--today")
+    ap.add_argument("--listings", default="data/hospitable-listings.json")
     ap.add_argument("--out", default="data/hospitable-summary.json")
     a = ap.parse_args()
 
@@ -44,6 +47,27 @@ def main():
     rates = json.load(open(a.rates)) if a.rates else {}
     blocked = set(json.load(open(a.blocked))) if a.blocked else set()
 
+    # --- which listings are live villas -------------------------------------
+    try:
+        cfg = json.load(open(a.listings))
+    except FileNotFoundError:
+        cfg = {}
+    clean = lambda m: {k: v for k, v in (m or {}).items() if not k.startswith("_")}
+    merge, exclude, keep = clean(cfg.get("merge")), clean(cfg.get("exclude")), clean(cfg.get("always_include"))
+    alias = {dup: prim for prim, dups in merge.items() for dup in dups if prim in props}
+    excluded = []
+    def drop(pid, reason):
+        if pid in props and pid not in keep:
+            excluded.append({"id": pid, "name": props[pid]["name"], "reason": reason})
+            del props[pid]
+    for dup, prim in alias.items():
+        drop(dup, f"duplicate listing of {props[prim]['name']}")
+    for pid, reason in exclude.items():
+        drop(pid, reason)
+    if cfg.get("auto_exclude_parent_listings", True):
+        for pid in [k for k, p in props.items() if (p.get("parent_child") or {}).get("type") == "parent"]:
+            drop(pid, "combined listing of villas already counted")
+
     stays = {pid: [] for pid in props}
     seen = set()
     for f in a.reservations:
@@ -52,15 +76,21 @@ def main():
                 continue
             seen.add(r["id"])
             for p in r.get("properties") or []:
-                if p["id"] in stays:
+                pid = alias.get(p["id"], p["id"])
+                if pid in stays:
                     rev = (((r.get("financials") or {}).get("host") or {}).get("revenue") or {}).get("amount")
-                    stays[p["id"]].append({
+                    stays[pid].append({
                         "arr": d(r["arrival_date"]), "dep": d(r["departure_date"]),
                         "nights": r.get("nights") or 0,
                         "revenue": (rev or 0) / 100,
                         "booked": r.get("booking_date"),
                         "platform": r.get("platform"),
                     })
+
+    if cfg.get("auto_exclude_no_bookings", True):
+        for pid in [k for k, v in stays.items() if not v]:
+            drop(pid, "no bookings in the last 90 / next 130 days")
+            del stays[pid]
 
     t7, t30 = today + dt.timedelta(days=7), today + dt.timedelta(days=30)
     p30 = today - dt.timedelta(days=30)
@@ -143,11 +173,12 @@ def main():
         "blocked_today": [{"name": v["name"], "rate_today": v["rate_today"], "next_checkin": v["next_checkin"]} for v in villas if v["status"] == "blocked"],
         "low_volume": [{k: v[k] for k in ("name", "occ_next30", "occ_last30", "status")} for v in low],
         "villas": villas,
+        "excluded_listings": excluded,
     }
     json.dump(out, open(a.out, "w"), indent=1, ensure_ascii=False)
     k = out["kpis"]
     print(f"{today}: {k['occupied_today']}/{n} occupied ({k['occupancy_today']:.0%}), "
-          f"{k['empty_today']} empty, {k['blocked_today']} blocked, next30 {k['occupancy_next30']:.0%}, low-volume {len(low)}")
+          f"{len(excluded)} listings excluded, {k['empty_today']} empty, {k['blocked_today']} blocked, next30 {k['occupancy_next30']:.0%}, low-volume {len(low)}")
     print("NOT_OCCUPIED_IDS=" + json.dumps([v["id"] for v in villas if v["status"] != "occupied"]))
 
 
