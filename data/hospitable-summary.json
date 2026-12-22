@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-12-21T22:40:33Z",
+ "updated_at": "2026-12-22T06:40:19Z",
  "date": "2026-12-22",
  "currency": "IDR",
  "kpis": {
   "villas": 52,
   "occupied_today": 23,
-  "empty_today": 21,
-  "blocked_today": 8,
+  "empty_today": 20,
+  "blocked_today": 9,
   "occupancy_today": 0.442,
   "occupancy_next7": 0.53,
   "occupancy_next30": 0.37,
@@ -19,8 +19,8 @@
   "checkouts_today": 6,
   "new_bookings_24h": 4,
   "low_volume_count": 30,
-  "avg_rate_empty_today": 1602050,
-  "unsold_value_today": 33643042
+  "avg_rate_empty_today": 1465961,
+  "unsold_value_today": 29319217
  },
  "empty_today": [
   {
@@ -63,7 +63,7 @@
    "name": "Villa Millie Umalas",
    "days_empty": 16,
    "empty_since": "2026-12-06",
-   "rate_today": 2254106,
+   "rate_today": 2000000,
    "next_checkin": "2026-12-29",
    "days_until_next": 7,
    "occ_next30": 0.3
@@ -72,7 +72,7 @@
    "name": "Ellure Ember Villa",
    "days_empty": 15,
    "empty_since": "2026-12-07",
-   "rate_today": 1671448,
+   "rate_today": 1594023,
    "next_checkin": "2026-12-25",
    "days_until_next": 3,
    "occ_next30": 0.27
@@ -99,7 +99,7 @@
    "name": "Villa Nuravi Pererenan Beach",
    "days_empty": 12,
    "empty_since": "2026-12-10",
-   "rate_today": 2683418,
+   "rate_today": 2250000,
    "next_checkin": "2026-12-26",
    "days_until_next": 4,
    "occ_next30": 0.5
@@ -123,15 +123,6 @@
    "occ_next30": 0.23
   },
   {
-   "name": "Green Dream 3",
-   "days_empty": 7,
-   "empty_since": "2026-12-15",
-   "rate_today": 1863831,
-   "next_checkin": "2026-12-26",
-   "days_until_next": 4,
-   "occ_next30": 0.3
-  },
-  {
    "name": "Villa Askara D",
    "days_empty": 3,
    "empty_since": "2026-12-19",
@@ -139,6 +130,15 @@
    "next_checkin": "2026-12-23",
    "days_until_next": 1,
    "occ_next30": 0.87
+  },
+  {
+   "name": "Jimbaran 1 BR No.4",
+   "days_empty": 1,
+   "empty_since": "2026-12-21",
+   "rate_today": 650000,
+   "next_checkin": "2026-12-24",
+   "days_until_next": 2,
+   "occ_next30": 0.27
   },
   {
    "name": "Villa Nawasena",
@@ -153,7 +153,7 @@
    "name": "Waveside Apartment No.2 Seseh",
    "days_empty": 1,
    "empty_since": "2026-12-21",
-   "rate_today": 602946,
+   "rate_today": 550000,
    "next_checkin": null,
    "days_until_next": null,
    "occ_next30": 0.0
@@ -171,7 +171,7 @@
    "name": "The Sunlit Loft : Modern 1BR Oasis in Pererenan",
    "days_empty": 0,
    "empty_since": "2026-12-22",
-   "rate_today": 878682,
+   "rate_today": 802848,
    "next_checkin": "2026-12-24",
    "days_until_next": 2,
    "occ_next30": 0.77
@@ -186,19 +186,10 @@
    "occ_next30": 0.63
   },
   {
-   "name": "Villa Localita Rosa Cepaka",
-   "days_empty": 0,
-   "empty_since": "2026-12-22",
-   "rate_today": 2204113,
-   "next_checkin": "2026-12-29",
-   "days_until_next": 7,
-   "occ_next30": 0.33
-  },
-  {
    "name": "Villa Ramanak",
    "days_empty": 0,
    "empty_since": "2026-12-22",
-   "rate_today": 1512152,
+   "rate_today": 1500000,
    "next_checkin": "2027-01-01",
    "days_until_next": 10,
    "occ_next30": 0.6
@@ -230,14 +221,19 @@
    "next_checkin": null
   },
   {
+   "name": "Green Dream 3",
+   "rate_today": 1897732,
+   "next_checkin": "2026-12-26"
+  },
+  {
+   "name": "Villa Localita Rosa Cepaka",
+   "rate_today": 2204113,
+   "next_checkin": "2026-12-29"
+  },
+  {
    "name": "Duplex Berawa | 2 x 3BR Private Pool Villas",
    "rate_today": 5868330,
    "next_checkin": null
-  },
-  {
-   "name": "Jimbaran 1 BR No.4",
-   "rate_today": 650000,
-   "next_checkin": "2026-12-24"
   },
   {
    "name": "Jimbaran 1 BR No.1",
@@ -246,7 +242,7 @@
   },
   {
    "name": "Ellure Pearl Villa",
-   "rate_today": 2627544,
+   "rate_today": 2460433,
    "next_checkin": "2026-12-29"
   },
   {
@@ -386,7 +382,7 @@
    "name": "Jimbaran 1 BR No.4",
    "occ_next30": 0.27,
    "occ_last30": 0.17,
-   "status": "blocked"
+   "status": "empty"
   },
   {
    "name": "Villa Askara A",
@@ -404,7 +400,7 @@
    "name": "Green Dream 3",
    "occ_next30": 0.3,
    "occ_last30": 0.77,
-   "status": "empty"
+   "status": "blocked"
   },
   {
    "name": "Villa Millie Umalas",
@@ -428,7 +424,7 @@
    "name": "Villa Localita Rosa Cepaka",
    "occ_next30": 0.33,
    "occ_last30": 1.0,
-   "status": "empty"
+   "status": "blocked"
   },
   {
    "name": "Jimbaran 1 BR No.2",
@@ -483,7 +479,7 @@
    "days_empty": 12,
    "next_checkin": "2026-12-26",
    "days_until_next": 4,
-   "rate_today": 2683418
+   "rate_today": 2250000
   },
   {
    "id": "bbf77f77-38a6-4a00-ac3f-666059d22ccf",
@@ -543,7 +539,7 @@
    "days_empty": 1,
    "next_checkin": null,
    "days_until_next": null,
-   "rate_today": 602946
+   "rate_today": 550000
   },
   {
    "id": "8c33c020-3653-4aa6-a65d-d4d44c40799a",
@@ -616,7 +612,7 @@
    "days_empty": 16,
    "next_checkin": "2026-12-29",
    "days_until_next": 7,
-   "rate_today": 2254106
+   "rate_today": 2000000
   },
   {
    "id": "07275a31-339c-4e1f-a9b0-566672a92c7a",
@@ -716,7 +712,7 @@
    "id": "442adb90-b7c0-4e98-b336-562d4e968e68",
    "name": "Green Dream 3",
    "bedrooms": 2,
-   "status": "empty",
+   "status": "blocked",
    "checkin_today": false,
    "checkout_today": false,
    "occ_next7": 0.43,
@@ -727,7 +723,7 @@
    "days_empty": 7,
    "next_checkin": "2026-12-26",
    "days_until_next": 4,
-   "rate_today": 1863831
+   "rate_today": 1897732
   },
   {
    "id": "fa34828c-caad-4ad7-a440-71bf6a06f1fd",
@@ -785,7 +781,7 @@
    "id": "fd21bff2-14cf-4c5f-90a7-32f6d6d0d278",
    "name": "Villa Localita Rosa Cepaka",
    "bedrooms": 3,
-   "status": "empty",
+   "status": "blocked",
    "checkin_today": false,
    "checkout_today": true,
    "occ_next7": 0.0,
@@ -909,7 +905,7 @@
    "id": "df24e473-14ac-4ba9-966e-146beda06d12",
    "name": "Jimbaran 1 BR No.4",
    "bedrooms": 1,
-   "status": "blocked",
+   "status": "empty",
    "checkin_today": false,
    "checkout_today": false,
    "occ_next7": 0.71,
@@ -1074,7 +1070,7 @@
    "days_empty": 18,
    "next_checkin": "2026-12-29",
    "days_until_next": 7,
-   "rate_today": 2627544
+   "rate_today": 2460433
   },
   {
    "id": "fbf9049b-b33d-45f5-98d6-c3262cb18a4d",
@@ -1121,7 +1117,7 @@
    "days_empty": 15,
    "next_checkin": "2026-12-25",
    "days_until_next": 3,
-   "rate_today": 1671448
+   "rate_today": 1594023
   },
   {
    "id": "07ce487f-d05e-442e-b233-dcc256058724",
@@ -1151,7 +1147,7 @@
    "days_empty": 0,
    "next_checkin": "2027-01-01",
    "days_until_next": 10,
-   "rate_today": 1512152
+   "rate_today": 1500000
   },
   {
    "id": "4ca3db8f-11dd-4d73-ad43-5c033dbcc85e",
@@ -1181,7 +1177,7 @@
    "days_empty": 0,
    "next_checkin": "2026-12-24",
    "days_until_next": 2,
-   "rate_today": 878682
+   "rate_today": 802848
   },
   {
    "id": "84a49e3d-1d75-4044-abc3-691675433275",
