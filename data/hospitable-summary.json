@@ -1,26 +1,26 @@
 {
- "updated_at": "2026-12-22T22:40:07Z",
+ "updated_at": "2026-12-23T06:39:49Z",
  "date": "2026-12-23",
  "currency": "IDR",
  "kpis": {
   "villas": 46,
   "occupied_today": 26,
-  "empty_today": 17,
-  "blocked_today": 3,
+  "empty_today": 18,
+  "blocked_today": 2,
   "occupancy_today": 0.565,
-  "occupancy_next7": 0.652,
-  "occupancy_next30": 0.413,
+  "occupancy_next7": 0.668,
+  "occupancy_next30": 0.45,
   "occupancy_last30": 0.563,
   "adr_last30": 1667435,
   "revpar_last30": 938838,
   "revenue_last30": 1295597082,
-  "revenue_on_books_next30": 1485452730,
+  "revenue_on_books_next30": 1587882838,
   "checkins_today": 7,
   "checkouts_today": 3,
-  "new_bookings_24h": 5,
-  "low_volume_count": 27,
-  "avg_rate_empty_today": 1900087,
-  "unsold_value_today": 32301471
+  "new_bookings_24h": 7,
+  "low_volume_count": 25,
+  "avg_rate_empty_today": 1866176,
+  "unsold_value_today": 33591175
  },
  "empty_today": [
   {
@@ -36,7 +36,7 @@
    "name": "Villa Millie Umalas",
    "days_empty": 17,
    "empty_since": "2026-12-06",
-   "rate_today": 2217826,
+   "rate_today": 2008000,
    "next_checkin": "2026-12-29",
    "days_until_next": 6,
    "occ_next30": 0.3
@@ -45,7 +45,7 @@
    "name": "Ellure Ember Villa",
    "days_empty": 16,
    "empty_since": "2026-12-07",
-   "rate_today": 1739526,
+   "rate_today": 1663344,
    "next_checkin": "2026-12-25",
    "days_until_next": 2,
    "occ_next30": 0.27
@@ -54,10 +54,10 @@
    "name": "Luméa 2 BR Villa - View, Pool, Sunset, Calm, Light",
    "days_empty": 15,
    "empty_since": "2026-12-08",
-   "rate_today": 2000000,
-   "next_checkin": null,
-   "days_until_next": null,
-   "occ_next30": 0.0
+   "rate_today": 2449536,
+   "next_checkin": "2026-12-25",
+   "days_until_next": 2,
+   "occ_next30": 0.93
   },
   {
    "name": "Villa Kamaya No.3",
@@ -72,7 +72,7 @@
    "name": "Villa Nuravi Pererenan Beach",
    "days_empty": 13,
    "empty_since": "2026-12-10",
-   "rate_today": 2765586,
+   "rate_today": 2357868,
    "next_checkin": "2026-12-26",
    "days_until_next": 3,
    "occ_next30": 0.5
@@ -85,6 +85,15 @@
    "next_checkin": null,
    "days_until_next": null,
    "occ_next30": 0.0
+  },
+  {
+   "name": "Green Dream 3",
+   "days_empty": 8,
+   "empty_since": "2026-12-15",
+   "rate_today": 1669191,
+   "next_checkin": "2026-12-26",
+   "days_until_next": 3,
+   "occ_next30": 0.3
   },
   {
    "name": "Green Dream 2",
@@ -126,7 +135,7 @@
    "name": "The Sunlit Loft : Modern 1BR Oasis in Pererenan",
    "days_empty": 1,
    "empty_since": "2026-12-22",
-   "rate_today": 918273,
+   "rate_today": 852346,
    "next_checkin": "2026-12-24",
    "days_until_next": 1,
    "occ_next30": 0.8
@@ -171,7 +180,7 @@
    "name": "Villa Arkas",
    "days_empty": 0,
    "empty_since": "2026-12-23",
-   "rate_today": 3754095,
+   "rate_today": 3684725,
    "next_checkin": "2026-12-24",
    "days_until_next": 1,
    "occ_next30": 0.67
@@ -184,13 +193,8 @@
    "next_checkin": "2026-12-24"
   },
   {
-   "name": "Green Dream 3",
-   "rate_today": 2284900,
-   "next_checkin": "2026-12-26"
-  },
-  {
    "name": "Ellure Pearl Villa",
-   "rate_today": 2796015,
+   "rate_today": 2756925,
    "next_checkin": "2026-12-29"
   }
  ],
@@ -199,12 +203,6 @@
    "name": "Jimbaran 2 BR",
    "occ_next30": 0.0,
    "occ_last30": 0.47,
-   "status": "empty"
-  },
-  {
-   "name": "Luméa 2 BR Villa - View, Pool, Sunset, Calm, Light",
-   "occ_next30": 0.0,
-   "occ_last30": 0.5,
    "status": "empty"
   },
   {
@@ -268,12 +266,6 @@
    "status": "occupied"
   },
   {
-   "name": "Villa Avante Pererenan",
-   "occ_next30": 0.23,
-   "occ_last30": 0.9,
-   "status": "occupied"
-  },
-  {
    "name": "Ellure Ember Villa",
    "occ_next30": 0.27,
    "occ_last30": 0.1,
@@ -295,7 +287,7 @@
    "name": "Green Dream 3",
    "occ_next30": 0.3,
    "occ_last30": 0.73,
-   "status": "blocked"
+   "status": "empty"
   },
   {
    "name": "Localita Jimbaran",
@@ -404,7 +396,7 @@
    "days_empty": 13,
    "next_checkin": "2026-12-26",
    "days_until_next": 3,
-   "rate_today": 2765586
+   "rate_today": 2357868
   },
   {
    "id": "bbf77f77-38a6-4a00-ac3f-666059d22ccf",
@@ -414,7 +406,7 @@
    "checkin_today": false,
    "checkout_today": false,
    "occ_next7": 1.0,
-   "occ_next30": 0.23,
+   "occ_next30": 1.0,
    "occ_last30": 0.9,
    "adr_last30": 1750892,
    "checkout": "2026-12-30"
@@ -533,7 +525,7 @@
    "days_empty": 17,
    "next_checkin": "2026-12-29",
    "days_until_next": 6,
-   "rate_today": 2217826
+   "rate_today": 2008000
   },
   {
    "id": "07275a31-339c-4e1f-a9b0-566672a92c7a",
@@ -569,7 +561,7 @@
    "id": "442adb90-b7c0-4e98-b336-562d4e968e68",
    "name": "Green Dream 3",
    "bedrooms": 2,
-   "status": "blocked",
+   "status": "empty",
    "checkin_today": false,
    "checkout_today": false,
    "occ_next7": 0.57,
@@ -580,7 +572,7 @@
    "days_empty": 8,
    "next_checkin": "2026-12-26",
    "days_until_next": 3,
-   "rate_today": 2284900
+   "rate_today": 1669191
   },
   {
    "id": "fa34828c-caad-4ad7-a440-71bf6a06f1fd",
@@ -727,15 +719,15 @@
    "status": "empty",
    "checkin_today": false,
    "checkout_today": false,
-   "occ_next7": 0.0,
-   "occ_next30": 0.0,
+   "occ_next7": 0.71,
+   "occ_next30": 0.93,
    "occ_last30": 0.5,
    "adr_last30": 2300000,
    "empty_since": "2026-12-08",
    "days_empty": 15,
-   "next_checkin": null,
-   "days_until_next": null,
-   "rate_today": 2000000
+   "next_checkin": "2026-12-25",
+   "days_until_next": 2,
+   "rate_today": 2449536
   },
   {
    "id": "df24e473-14ac-4ba9-966e-146beda06d12",
@@ -877,7 +869,7 @@
    "days_empty": 19,
    "next_checkin": "2026-12-29",
    "days_until_next": 6,
-   "rate_today": 2796015
+   "rate_today": 2756925
   },
   {
    "id": "fbf9049b-b33d-45f5-98d6-c3262cb18a4d",
@@ -924,7 +916,7 @@
    "days_empty": 16,
    "next_checkin": "2026-12-25",
    "days_until_next": 2,
-   "rate_today": 1739526
+   "rate_today": 1663344
   },
   {
    "id": "07ce487f-d05e-442e-b233-dcc256058724",
@@ -971,7 +963,7 @@
    "days_empty": 0,
    "next_checkin": "2026-12-24",
    "days_until_next": 1,
-   "rate_today": 3754095
+   "rate_today": 3684725
   },
   {
    "id": "964755f2-8adc-484d-b102-b1ecbd37b3dd",
@@ -988,7 +980,7 @@
    "days_empty": 1,
    "next_checkin": "2026-12-24",
    "days_until_next": 1,
-   "rate_today": 918273
+   "rate_today": 852346
   },
   {
    "id": "84a49e3d-1d75-4044-abc3-691675433275",
