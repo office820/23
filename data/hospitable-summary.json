@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T04:53:52Z",
+ "updated_at": "2026-12-25T06:41:01Z",
  "date": "2026-12-25",
  "currency": "IDR",
  "kpis": {
@@ -8,19 +8,19 @@
   "empty_today": 11,
   "blocked_today": 1,
   "occupancy_today": 0.739,
-  "occupancy_next7": 0.755,
-  "occupancy_next30": 0.441,
+  "occupancy_next7": 0.752,
+  "occupancy_next30": 0.44,
   "occupancy_last30": 0.567,
   "adr_last30": 1699017,
   "revpar_last30": 962776,
   "revenue_last30": 1328631527,
-  "revenue_on_books_next30": 1533761037,
+  "revenue_on_books_next30": 1532070307,
   "checkins_today": 8,
   "checkouts_today": 5,
-  "new_bookings_24h": 7,
+  "new_bookings_24h": 6,
   "low_volume_count": 25,
-  "avg_rate_empty_today": 2209472,
-  "unsold_value_today": 24304197
+  "avg_rate_empty_today": 2164929,
+  "unsold_value_today": 23814215
  },
  "empty_today": [
   {
@@ -36,7 +36,7 @@
    "name": "Villa Millie Umalas",
    "days_empty": 19,
    "empty_since": "2026-12-06",
-   "rate_today": 2000000,
+   "rate_today": 2207234,
    "next_checkin": "2026-12-29",
    "days_until_next": 4,
    "occ_next30": 0.3
@@ -54,7 +54,7 @@
    "name": "Villa Nuravi Pererenan Beach",
    "days_empty": 15,
    "empty_since": "2026-12-10",
-   "rate_today": 2723440,
+   "rate_today": 2250000,
    "next_checkin": "2026-12-28",
    "days_until_next": 3,
    "occ_next30": 0.27
@@ -63,7 +63,7 @@
    "name": "Waveside Apartment No.3 Seseh",
    "days_empty": 12,
    "empty_since": "2026-12-13",
-   "rate_today": 650927,
+   "rate_today": 586489,
    "next_checkin": null,
    "days_until_next": null,
    "occ_next30": 0.0
@@ -90,7 +90,7 @@
    "name": "Villa Ramanak",
    "days_empty": 3,
    "empty_since": "2026-12-22",
-   "rate_today": 1676756,
+   "rate_today": 1658909,
    "next_checkin": "2027-01-01",
    "days_until_next": 7,
    "occ_next30": 0.7
@@ -99,7 +99,7 @@
    "name": "Ellure Ash Villa",
    "days_empty": 2,
    "empty_since": "2026-12-23",
-   "rate_today": 3102581,
+   "rate_today": 3020912,
    "next_checkin": "2026-12-29",
    "days_until_next": 4,
    "occ_next30": 0.03
@@ -117,7 +117,7 @@
    "name": "Villa Askara D",
    "days_empty": 0,
    "empty_since": "2026-12-25",
-   "rate_today": 1063607,
+   "rate_today": 1003785,
    "next_checkin": "2026-12-28",
    "days_until_next": 3,
    "occ_next30": 0.9
@@ -168,6 +168,12 @@
    "status": "occupied"
   },
   {
+   "name": "Jimbaran 1 BR No.3",
+   "occ_next30": 0.13,
+   "occ_last30": 0.27,
+   "status": "occupied"
+  },
+  {
    "name": "Jimbaran 2 BR",
    "occ_next30": 0.17,
    "occ_last30": 0.4,
@@ -177,12 +183,6 @@
    "name": "Villa Askara A",
    "occ_next30": 0.17,
    "occ_last30": 0.7,
-   "status": "occupied"
-  },
-  {
-   "name": "Jimbaran 1 BR No.3",
-   "occ_next30": 0.2,
-   "occ_last30": 0.27,
    "status": "occupied"
   },
   {
@@ -324,7 +324,7 @@
    "days_empty": 15,
    "next_checkin": "2026-12-28",
    "days_until_next": 3,
-   "rate_today": 2723440
+   "rate_today": 2250000
   },
   {
    "id": "bbf77f77-38a6-4a00-ac3f-666059d22ccf",
@@ -371,7 +371,7 @@
    "days_empty": 12,
    "next_checkin": null,
    "days_until_next": null,
-   "rate_today": 650927
+   "rate_today": 586489
   },
   {
    "id": "3ad3383e-66bb-4156-8531-9734f6570e6e",
@@ -453,7 +453,7 @@
    "days_empty": 19,
    "next_checkin": "2026-12-29",
    "days_until_next": 4,
-   "rate_today": 2000000
+   "rate_today": 2207234
   },
   {
    "id": "07275a31-339c-4e1f-a9b0-566672a92c7a",
@@ -669,8 +669,8 @@
    "status": "occupied",
    "checkin_today": false,
    "checkout_today": false,
-   "occ_next7": 0.71,
-   "occ_next30": 0.2,
+   "occ_next7": 0.57,
+   "occ_next30": 0.13,
    "occ_last30": 0.27,
    "adr_last30": 664933,
    "checkout": "2026-12-26"
@@ -768,7 +768,7 @@
    "days_empty": 0,
    "next_checkin": "2026-12-28",
    "days_until_next": 3,
-   "rate_today": 1063607
+   "rate_today": 1003785
   },
   {
    "id": "4211388d-171c-43d1-8853-8c51049d060c",
@@ -815,7 +815,7 @@
    "days_empty": 2,
    "next_checkin": "2026-12-29",
    "days_until_next": 4,
-   "rate_today": 3102581
+   "rate_today": 3020912
   },
   {
    "id": "76786161-a242-45e2-bbd7-c38977650885",
@@ -858,7 +858,7 @@
    "days_empty": 3,
    "next_checkin": "2027-01-01",
    "days_until_next": 7,
-   "rate_today": 1676756
+   "rate_today": 1658909
   },
   {
    "id": "4ca3db8f-11dd-4d73-ad43-5c033dbcc85e",
