@@ -1,12 +1,12 @@
 {
- "updated_at": "2026-12-26T22:41:09Z",
+ "updated_at": "2026-12-27T06:40:30Z",
  "date": "2026-12-27",
  "currency": "IDR",
  "kpis": {
   "villas": 46,
   "occupied_today": 35,
-  "empty_today": 11,
-  "blocked_today": 0,
+  "empty_today": 10,
+  "blocked_today": 1,
   "occupancy_today": 0.761,
   "occupancy_next7": 0.767,
   "occupancy_next30": 0.422,
@@ -17,10 +17,10 @@
   "revenue_on_books_next30": 1409612891,
   "checkins_today": 3,
   "checkouts_today": 4,
-  "new_bookings_24h": 4,
+  "new_bookings_24h": 1,
   "low_volume_count": 24,
-  "avg_rate_empty_today": 2156171,
-  "unsold_value_today": 23717886
+  "avg_rate_empty_today": 2250272,
+  "unsold_value_today": 22502718
  },
  "empty_today": [
   {
@@ -36,7 +36,7 @@
    "name": "Villa Millie Umalas",
    "days_empty": 21,
    "empty_since": "2026-12-06",
-   "rate_today": 2000000,
+   "rate_today": 2325446,
    "next_checkin": "2026-12-29",
    "days_until_next": 2,
    "occ_next30": 0.3
@@ -67,15 +67,6 @@
    "next_checkin": "2026-12-29",
    "days_until_next": 2,
    "occ_next30": 0.33
-  },
-  {
-   "name": "Villa Ramanak",
-   "days_empty": 5,
-   "empty_since": "2026-12-22",
-   "rate_today": 1540614,
-   "next_checkin": "2027-01-01",
-   "days_until_next": 5,
-   "occ_next30": 0.77
   },
   {
    "name": "Ellure Ash Villa",
@@ -123,7 +114,13 @@
    "occ_next30": 0.73
   }
  ],
- "blocked_today": [],
+ "blocked_today": [
+  {
+   "name": "Villa Ramanak",
+   "rate_today": 1540614,
+   "next_checkin": "2027-01-01"
+  }
+ ],
  "low_volume": [
   {
    "name": "Villa Kamaya No.2",
@@ -433,7 +430,7 @@
    "days_empty": 21,
    "next_checkin": "2026-12-29",
    "days_until_next": 2,
-   "rate_today": 2000000
+   "rate_today": 2325446
   },
   {
    "id": "07275a31-339c-4e1f-a9b0-566672a92c7a",
@@ -827,7 +824,7 @@
    "id": "74a6fc61-14b6-4044-8f88-779c5a0424df",
    "name": "Villa Ramanak",
    "bedrooms": 2,
-   "status": "empty",
+   "status": "blocked",
    "checkin_today": false,
    "checkout_today": false,
    "occ_next7": 0.29,
