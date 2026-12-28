@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T22:40:22Z",
+ "updated_at": "2026-12-28T06:41:25Z",
  "date": "2026-12-28",
  "currency": "IDR",
  "kpis": {
@@ -8,19 +8,19 @@
   "empty_today": 6,
   "blocked_today": 2,
   "occupancy_today": 0.826,
-  "occupancy_next7": 0.761,
-  "occupancy_next30": 0.42,
+  "occupancy_next7": 0.755,
+  "occupancy_next30": 0.425,
   "occupancy_last30": 0.58,
-  "adr_last30": 1786537,
-  "revpar_last30": 1036968,
-  "revenue_last30": 1431016431,
-  "revenue_on_books_next30": 1374661683,
-  "checkins_today": 5,
-  "checkouts_today": 3,
-  "new_bookings_24h": 4,
+  "adr_last30": 1784457,
+  "revpar_last30": 1035761,
+  "revenue_last30": 1429349765,
+  "revenue_on_books_next30": 1398269781,
+  "checkins_today": 6,
+  "checkouts_today": 4,
+  "new_bookings_24h": 6,
   "low_volume_count": 25,
-  "avg_rate_empty_today": 2540110,
-  "unsold_value_today": 15240657
+  "avg_rate_empty_today": 2368904,
+  "unsold_value_today": 14213425
  },
  "empty_today": [
   {
@@ -36,7 +36,7 @@
    "name": "Villa Millie Umalas",
    "days_empty": 22,
    "empty_since": "2026-12-06",
-   "rate_today": 3031319,
+   "rate_today": 2326970,
    "next_checkin": "2026-12-29",
    "days_until_next": 1,
    "occ_next30": 0.3
@@ -45,7 +45,7 @@
    "name": "Villa Localita Rosa Cepaka",
    "days_empty": 6,
    "empty_since": "2026-12-22",
-   "rate_today": 2655001,
+   "rate_today": 2332118,
    "next_checkin": "2026-12-29",
    "days_until_next": 1,
    "occ_next30": 0.33
@@ -134,6 +134,12 @@
    "status": "empty"
   },
   {
+   "name": "Villa Nuravi Pererenan Beach",
+   "occ_next30": 0.1,
+   "occ_last30": 0.43,
+   "status": "occupied"
+  },
+  {
    "name": "Jimbaran 1 BR No.4",
    "occ_next30": 0.13,
    "occ_last30": 0.3,
@@ -149,18 +155,6 @@
    "name": "Villa Localita GWK",
    "occ_next30": 0.17,
    "occ_last30": 0.33,
-   "status": "occupied"
-  },
-  {
-   "name": "Villa Nuravi Pererenan Beach",
-   "occ_next30": 0.17,
-   "occ_last30": 0.43,
-   "status": "occupied"
-  },
-  {
-   "name": "Villa Askara A",
-   "occ_next30": 0.2,
-   "occ_last30": 0.7,
    "status": "occupied"
   },
   {
@@ -194,15 +188,21 @@
    "status": "occupied"
   },
   {
+   "name": "Ellure Ember Villa",
+   "occ_next30": 0.23,
+   "occ_last30": 0.2,
+   "status": "occupied"
+  },
+  {
    "name": "Green Dream 3",
    "occ_next30": 0.23,
    "occ_last30": 0.63,
    "status": "occupied"
   },
   {
-   "name": "Ellure Ember Villa",
-   "occ_next30": 0.27,
-   "occ_last30": 0.2,
+   "name": "Villa Askara A",
+   "occ_next30": 0.23,
+   "occ_last30": 0.7,
    "status": "occupied"
   },
   {
@@ -274,13 +274,13 @@
    "name": "Villa Nuravi Pererenan Beach",
    "bedrooms": 3,
    "status": "occupied",
-   "checkin_today": false,
-   "checkout_today": false,
-   "occ_next7": 0.71,
-   "occ_next30": 0.17,
+   "checkin_today": true,
+   "checkout_today": true,
+   "occ_next7": 0.43,
+   "occ_next30": 0.1,
    "occ_last30": 0.43,
-   "adr_last30": 1988205,
-   "checkout": "2027-01-02"
+   "adr_last30": 1860000,
+   "checkout": "2026-12-31"
   },
   {
    "id": "bbf77f77-38a6-4a00-ac3f-666059d22ccf",
@@ -401,7 +401,7 @@
    "days_empty": 22,
    "next_checkin": "2026-12-29",
    "days_until_next": 1,
-   "rate_today": 3031319
+   "rate_today": 2326970
   },
   {
    "id": "07275a31-339c-4e1f-a9b0-566672a92c7a",
@@ -513,7 +513,7 @@
    "days_empty": 6,
    "next_checkin": "2026-12-29",
    "days_until_next": 1,
-   "rate_today": 2655001
+   "rate_today": 2332118
   },
   {
    "id": "a4ff6b78-77da-4ec6-bdd7-9775169dd93e",
@@ -656,8 +656,8 @@
    "status": "occupied",
    "checkin_today": false,
    "checkout_today": false,
-   "occ_next7": 0.86,
-   "occ_next30": 0.2,
+   "occ_next7": 1.0,
+   "occ_next30": 0.23,
    "occ_last30": 0.7,
    "adr_last30": 976827,
    "checkout": "2026-12-30"
@@ -772,8 +772,8 @@
    "status": "occupied",
    "checkin_today": true,
    "checkout_today": true,
-   "occ_next7": 1.14,
-   "occ_next30": 0.27,
+   "occ_next7": 1.0,
+   "occ_next30": 0.23,
    "occ_last30": 0.2,
    "adr_last30": 1897705,
    "checkout": "2026-12-30"
@@ -816,7 +816,7 @@
    "checkin_today": false,
    "checkout_today": false,
    "occ_next7": 0.86,
-   "occ_next30": 0.7,
+   "occ_next30": 0.97,
    "occ_last30": 0.2,
    "adr_last30": 4549815,
    "checkout": "2027-01-03"
