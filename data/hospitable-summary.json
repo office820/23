@@ -1,26 +1,26 @@
 {
- "updated_at": "2026-12-28T22:41:11Z",
+ "updated_at": "2026-12-29T06:41:07Z",
  "date": "2026-12-29",
  "currency": "IDR",
  "kpis": {
   "villas": 46,
-  "occupied_today": 38,
-  "empty_today": 5,
+  "occupied_today": 39,
+  "empty_today": 4,
   "blocked_today": 3,
-  "occupancy_today": 0.826,
-  "occupancy_next7": 0.717,
-  "occupancy_next30": 0.407,
+  "occupancy_today": 0.848,
+  "occupancy_next7": 0.73,
+  "occupancy_next30": 0.409,
   "occupancy_last30": 0.586,
   "adr_last30": 1813729,
   "revpar_last30": 1061951,
   "revenue_last30": 1465493042,
-  "revenue_on_books_next30": 1334221626,
-  "checkins_today": 6,
+  "revenue_on_books_next30": 1344421390,
+  "checkins_today": 7,
   "checkouts_today": 6,
   "new_bookings_24h": 5,
   "low_volume_count": 25,
-  "avg_rate_empty_today": 1265510,
-  "unsold_value_today": 6327549
+  "avg_rate_empty_today": 1367501,
+  "unsold_value_today": 5470004
  },
  "empty_today": [
   {
@@ -33,22 +33,13 @@
    "occ_next30": 0.07
   },
   {
-   "name": "Jimbaran 1 BR No.3",
-   "days_empty": 0,
-   "empty_since": "2026-12-29",
-   "rate_today": 857545,
-   "next_checkin": "2027-01-31",
-   "days_until_next": 33,
-   "occ_next30": 0.0
-  },
-  {
    "name": "Villa Localita GWK",
    "days_empty": 0,
    "empty_since": "2026-12-29",
    "rate_today": 2259656,
-   "next_checkin": "2027-01-01",
-   "days_until_next": 3,
-   "occ_next30": 0.3
+   "next_checkin": "2026-12-30",
+   "days_until_next": 1,
+   "occ_next30": 0.37
   },
   {
    "name": "Villa Nawasena",
@@ -72,7 +63,7 @@
  "blocked_today": [
   {
    "name": "Green Dream 2",
-   "rate_today": 1972527,
+   "rate_today": 1772380,
    "next_checkin": null
   },
   {
@@ -94,12 +85,6 @@
    "status": "blocked"
   },
   {
-   "name": "Jimbaran 1 BR No.3",
-   "occ_next30": 0.0,
-   "occ_last30": 0.27,
-   "status": "empty"
-  },
-  {
    "name": "Villa Kamaya No.2",
    "occ_next30": 0.0,
    "occ_last30": 0.9,
@@ -115,6 +100,12 @@
    "name": "Ellure Ash Villa",
    "occ_next30": 0.03,
    "occ_last30": 0.2,
+   "status": "occupied"
+  },
+  {
+   "name": "Jimbaran 1 BR No.3",
+   "occ_next30": 0.03,
+   "occ_last30": 0.27,
    "status": "occupied"
   },
   {
@@ -208,12 +199,6 @@
    "status": "occupied"
   },
   {
-   "name": "Villa Localita GWK",
-   "occ_next30": 0.3,
-   "occ_last30": 0.37,
-   "status": "empty"
-  },
-  {
    "name": "Villa Millie Umalas",
    "occ_next30": 0.3,
    "occ_last30": 0.17,
@@ -236,6 +221,12 @@
    "occ_next30": 0.33,
    "occ_last30": 0.77,
    "status": "occupied"
+  },
+  {
+   "name": "Villa Localita GWK",
+   "occ_next30": 0.37,
+   "occ_last30": 0.37,
+   "status": "empty"
   }
  ],
  "villas": [
@@ -492,7 +483,7 @@
    "days_empty": 0,
    "next_checkin": null,
    "days_until_next": null,
-   "rate_today": 1972527
+   "rate_today": 1772380
   },
   {
    "id": "fd21bff2-14cf-4c5f-90a7-32f6d6d0d278",
@@ -570,14 +561,14 @@
    "status": "empty",
    "checkin_today": false,
    "checkout_today": true,
-   "occ_next7": 0.57,
-   "occ_next30": 0.3,
+   "occ_next7": 0.86,
+   "occ_next30": 0.37,
    "occ_last30": 0.37,
    "adr_last30": 2011801,
    "empty_since": "2026-12-29",
    "days_empty": 0,
-   "next_checkin": "2027-01-01",
-   "days_until_next": 3,
+   "next_checkin": "2026-12-30",
+   "days_until_next": 1,
    "rate_today": 2259656
   },
   {
@@ -610,18 +601,14 @@
    "id": "207b38bd-3e56-4451-9e6f-70657ae5ade1",
    "name": "Jimbaran 1 BR No.3",
    "bedrooms": 1,
-   "status": "empty",
-   "checkin_today": false,
+   "status": "occupied",
+   "checkin_today": true,
    "checkout_today": true,
-   "occ_next7": 0.0,
-   "occ_next30": 0.0,
+   "occ_next7": 0.14,
+   "occ_next30": 0.03,
    "occ_last30": 0.27,
    "adr_last30": 709892,
-   "empty_since": "2026-12-29",
-   "days_empty": 0,
-   "next_checkin": "2027-01-31",
-   "days_until_next": 33,
-   "rate_today": 857545
+   "checkout": "2026-12-30"
   },
   {
    "id": "887f650d-e194-4850-bc10-a67b8f2d8558",
@@ -807,8 +794,8 @@
    "status": "occupied",
    "checkin_today": false,
    "checkout_today": false,
-   "occ_next7": 0.86,
-   "occ_next30": 0.97,
+   "occ_next7": 1.0,
+   "occ_next30": 1.0,
    "occ_last30": 0.23,
    "adr_last30": 4623910,
    "checkout": "2027-01-03"
