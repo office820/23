@@ -1,8 +1,19 @@
 {
-  "updated_at": "2026-12-29T10:51:36Z",
+  "updated_at": "2026-12-30T22:51:19Z",
   "timezone": "Asia/Makassar",
-  "headline": "Horizon 3: arrange the December first payment and settle the guarantee clause before Thursday's construction meeting.",
+  "headline": "Horizon Cemagi meeting today 13:00: settle the guarantee clause and 10% final payment, and arrange Horizon 3 funds.",
   "items": [
+    {
+      "id": "hiring-offer-letter",
+      "kind": "task",
+      "title": "Send offer letter to sales candidate",
+      "detail": "Promised in the interview: base salary, 3-month probation, commission from day one. Candidate wants to start ASAP.",
+      "due": "2026-12-30",
+      "importance": "high",
+      "source": "plaud",
+      "source_ref": "12-30 Interview: Property Sales and Management Role",
+      "meeting": null
+    },
     {
       "id": "horizon3-funds-loan",
       "kind": "deadline",
@@ -45,17 +56,6 @@
       }
     },
     {
-      "id": "horizon3-power-of-attorney",
-      "kind": "task",
-      "title": "Sign & scan power of attorney",
-      "detail": "Document-specific POA, sent by the company with the cooperation agreement.",
-      "due": null,
-      "importance": "medium",
-      "source": "plaud",
-      "source_ref": "12-18 Contract Review: Horizon 3 Agreement",
-      "meeting": null
-    },
-    {
       "id": "rheingolf-stand-materials",
       "kind": "deadline",
       "title": "Rheingolf stand: decide & send material",
@@ -78,6 +78,28 @@
       "meeting": null
     },
     {
+      "id": "horizon2-final-payment",
+      "kind": "deadline",
+      "title": "Horizon 2 final payment",
+      "detail": "Expected around mid-February, after finishing work and final review.",
+      "due": "2027-02-15",
+      "importance": "low",
+      "source": "plaud",
+      "source_ref": "12-18 Contract Review: Horizon 3 Agreement",
+      "meeting": null
+    },
+    {
+      "id": "horizon3-power-of-attorney",
+      "kind": "task",
+      "title": "Sign & scan power of attorney",
+      "detail": "Document-specific POA, sent by the company with the cooperation agreement.",
+      "due": null,
+      "importance": "medium",
+      "source": "plaud",
+      "source_ref": "12-18 Contract Review: Horizon 3 Agreement",
+      "meeting": null
+    },
+    {
       "id": "jalan-ulaman-contract",
       "kind": "task",
       "title": "Follow up Jalan Ulaman contract",
@@ -89,14 +111,36 @@
       "meeting": null
     },
     {
-      "id": "horizon2-final-payment",
-      "kind": "deadline",
-      "title": "Horizon 2 final payment",
-      "detail": "Expected around mid-February, after finishing work and final review.",
-      "due": "2027-02-15",
-      "importance": "low",
+      "id": "villa4-pool-maintenance",
+      "kind": "task",
+      "title": "Plan January repairs from Villa Four",
+      "detail": "Start with Villa Four's pool leak and plant tank, check its water heater and planter, then move villa by villa.",
+      "due": null,
+      "importance": "medium",
       "source": "plaud",
-      "source_ref": "12-18 Contract Review: Horizon 3 Agreement",
+      "source_ref": "12-30 Management Meeting: Four-Villa Maintenance Priorities",
+      "meeting": null
+    },
+    {
+      "id": "villas-pdam-doors",
+      "kind": "task",
+      "title": "Check PDAM & door repairs",
+      "detail": "Check whether the four villas can connect to PDAM; ask a woodworker to inspect the doors (repair or replace).",
+      "due": null,
+      "importance": "medium",
+      "source": "plaud",
+      "source_ref": "12-30 Management Meeting: Four-Villa Maintenance Priorities",
+      "meeting": null
+    },
+    {
+      "id": "hiring-commission-meeting",
+      "kind": "task",
+      "title": "Meet candidate on commission",
+      "detail": "Agreed to meet again next week to settle the commission structure (own vs company leads, management fees).",
+      "due": null,
+      "importance": "medium",
+      "source": "plaud",
+      "source_ref": "12-30 Interview: Property Sales and Management Role",
       "meeting": null
     }
   ]
