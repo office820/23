@@ -1,26 +1,26 @@
 {
- "updated_at": "2026-12-29T22:40:58Z",
+ "updated_at": "2026-12-30T06:40:58Z",
  "date": "2026-12-30",
  "currency": "IDR",
  "kpis": {
   "villas": 46,
-  "occupied_today": 38,
-  "empty_today": 3,
-  "blocked_today": 5,
-  "occupancy_today": 0.826,
-  "occupancy_next7": 0.693,
-  "occupancy_next30": 0.391,
+  "occupied_today": 40,
+  "empty_today": 2,
+  "blocked_today": 4,
+  "occupancy_today": 0.87,
+  "occupancy_next7": 0.73,
+  "occupancy_next30": 0.403,
   "occupancy_last30": 0.592,
   "adr_last30": 1859841,
   "revpar_last30": 1101080,
   "revenue_last30": 1519490032,
-  "revenue_on_books_next30": 1263460390,
-  "checkins_today": 7,
+  "revenue_on_books_next30": 1293011850,
+  "checkins_today": 9,
   "checkouts_today": 8,
-  "new_bookings_24h": 4,
+  "new_bookings_24h": 5,
   "low_volume_count": 26,
-  "avg_rate_empty_today": 966541,
-  "unsold_value_today": 2899622
+  "avg_rate_empty_today": 821824,
+  "unsold_value_today": 1643648
  },
  "empty_today": [
   {
@@ -36,30 +36,16 @@
    "name": "Jimbaran 1 BR No.3",
    "days_empty": 0,
    "empty_since": "2026-12-30",
-   "rate_today": 917653,
+   "rate_today": 875085,
    "next_checkin": "2027-01-31",
    "days_until_next": 32,
    "occ_next30": 0.0
-  },
-  {
-   "name": "Villa Askara B",
-   "days_empty": 0,
-   "empty_since": "2026-12-30",
-   "rate_today": 1213406,
-   "next_checkin": "2026-12-31",
-   "days_until_next": 1,
-   "occ_next30": 0.77
   }
  ],
  "blocked_today": [
   {
    "name": "Green Dream 2",
-   "rate_today": 2309847,
-   "next_checkin": null
-  },
-  {
-   "name": "Jimbaran 2 BR",
-   "rate_today": 1205948,
+   "rate_today": 2086669,
    "next_checkin": null
   },
   {
@@ -98,12 +84,6 @@
    "status": "empty"
   },
   {
-   "name": "Jimbaran 2 BR",
-   "occ_next30": 0.0,
-   "occ_last30": 0.4,
-   "status": "blocked"
-  },
-  {
    "name": "Villa Kamaya No.2",
    "occ_next30": 0.0,
    "occ_last30": 0.87,
@@ -114,12 +94,6 @@
    "occ_next30": 0.0,
    "occ_last30": 0.57,
    "status": "empty"
-  },
-  {
-   "name": "Villa Nuravi Pererenan Beach",
-   "occ_next30": 0.03,
-   "occ_last30": 0.43,
-   "status": "occupied"
   },
   {
    "name": "Jimbaran 1 BR No.4",
@@ -158,6 +132,12 @@
    "status": "occupied"
   },
   {
+   "name": "Villa Nuravi Pererenan Beach",
+   "occ_next30": 0.13,
+   "occ_last30": 0.43,
+   "status": "occupied"
+  },
+  {
    "name": "Villa Vue Berawa",
    "occ_next30": 0.13,
    "occ_last30": 0.63,
@@ -176,12 +156,6 @@
    "status": "occupied"
   },
   {
-   "name": "Villa Askara A",
-   "occ_next30": 0.17,
-   "occ_last30": 0.7,
-   "status": "occupied"
-  },
-  {
    "name": "Waveside Apartment No.1 Seseh",
    "occ_next30": 0.2,
    "occ_last30": 0.93,
@@ -191,6 +165,12 @@
    "name": "Ellure Pearl Villa",
    "occ_next30": 0.23,
    "occ_last30": 0.17,
+   "status": "occupied"
+  },
+  {
+   "name": "Jimbaran 2 BR",
+   "occ_next30": 0.23,
+   "occ_last30": 0.4,
    "status": "occupied"
   },
   {
@@ -221,6 +201,12 @@
    "name": "Villa Localita Rosa Cepaka",
    "occ_next30": 0.3,
    "occ_last30": 0.77,
+   "status": "occupied"
+  },
+  {
+   "name": "Villa Askara A",
+   "occ_next30": 0.37,
+   "occ_last30": 0.7,
    "status": "occupied"
   },
   {
@@ -270,8 +256,8 @@
    "status": "occupied",
    "checkin_today": false,
    "checkout_today": false,
-   "occ_next7": 0.14,
-   "occ_next30": 0.03,
+   "occ_next7": 0.57,
+   "occ_next30": 0.13,
    "occ_last30": 0.43,
    "adr_last30": 2007008,
    "checkout": "2026-12-31"
@@ -490,7 +476,7 @@
    "days_empty": 1,
    "next_checkin": null,
    "days_until_next": null,
-   "rate_today": 2309847
+   "rate_today": 2086669
   },
   {
    "id": "fd21bff2-14cf-4c5f-90a7-32f6d6d0d278",
@@ -611,7 +597,7 @@
    "days_empty": 0,
    "next_checkin": "2027-01-31",
    "days_until_next": 32,
-   "rate_today": 917653
+   "rate_today": 875085
   },
   {
    "id": "887f650d-e194-4850-bc10-a67b8f2d8558",
@@ -630,18 +616,14 @@
    "id": "a57ab9ba-ea3e-469e-aa67-c022822baa03",
    "name": "Jimbaran 2 BR",
    "bedrooms": 2,
-   "status": "blocked",
-   "checkin_today": false,
+   "status": "occupied",
+   "checkin_today": true,
    "checkout_today": true,
-   "occ_next7": 0.0,
-   "occ_next30": 0.0,
+   "occ_next7": 1.0,
+   "occ_next30": 0.23,
    "occ_last30": 0.4,
    "adr_last30": 1297842,
-   "empty_since": "2026-12-30",
-   "days_empty": 0,
-   "next_checkin": null,
-   "days_until_next": null,
-   "rate_today": 1205948
+   "checkout": "2027-01-06"
   },
   {
    "id": "d51b47ad-e0ae-4eb0-a4b3-0b8b0afd4cb4",
@@ -650,8 +632,8 @@
    "status": "occupied",
    "checkin_today": true,
    "checkout_today": true,
-   "occ_next7": 0.71,
-   "occ_next30": 0.17,
+   "occ_next7": 0.86,
+   "occ_next30": 0.37,
    "occ_last30": 0.7,
    "adr_last30": 929637,
    "checkout": "2026-12-31"
@@ -673,18 +655,14 @@
    "id": "596afc71-25cd-4747-85f5-e8f6883c7d53",
    "name": "Villa Askara B",
    "bedrooms": 1,
-   "status": "empty",
-   "checkin_today": false,
+   "status": "occupied",
+   "checkin_today": true,
    "checkout_today": true,
-   "occ_next7": 0.86,
-   "occ_next30": 0.77,
+   "occ_next7": 1.0,
+   "occ_next30": 0.8,
    "occ_last30": 0.8,
    "adr_last30": 1035309,
-   "empty_since": "2026-12-30",
-   "days_empty": 0,
-   "next_checkin": "2026-12-31",
-   "days_until_next": 1,
-   "rate_today": 1213406
+   "checkout": "2026-12-31"
   },
   {
    "id": "8da3d9e9-c6fd-401f-8827-448e07a90bde",
