@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T22:40:56Z",
+ "updated_at": "2026-12-31T06:41:16Z",
  "date": "2026-12-31",
  "currency": "IDR",
  "kpis": {
@@ -8,26 +8,26 @@
   "empty_today": 1,
   "blocked_today": 4,
   "occupancy_today": 0.891,
-  "occupancy_next7": 0.665,
-  "occupancy_next30": 0.378,
+  "occupancy_next7": 0.646,
+  "occupancy_next30": 0.367,
   "occupancy_last30": 0.601,
-  "adr_last30": 1899545,
-  "revpar_last30": 1142480,
-  "revenue_last30": 1576622290,
-  "revenue_on_books_next30": 1200484902,
+  "adr_last30": 1899822,
+  "revpar_last30": 1142647,
+  "revenue_last30": 1576852249,
+  "revenue_on_books_next30": 1176453636,
   "checkins_today": 5,
   "checkouts_today": 5,
-  "new_bookings_24h": 6,
-  "low_volume_count": 28,
-  "avg_rate_empty_today": 969308,
-  "unsold_value_today": 969308
+  "new_bookings_24h": 3,
+  "low_volume_count": 29,
+  "avg_rate_empty_today": 896393,
+  "unsold_value_today": 896393
  },
  "empty_today": [
   {
    "name": "Jimbaran 1 BR No.3",
    "days_empty": 1,
    "empty_since": "2026-12-30",
-   "rate_today": 969308,
+   "rate_today": 896393,
    "next_checkin": "2027-01-31",
    "days_until_next": 31,
    "occ_next30": 0.0
@@ -36,7 +36,7 @@
  "blocked_today": [
   {
    "name": "Green Dream 2",
-   "rate_today": 2589686,
+   "rate_today": 2314360,
    "next_checkin": null
   },
   {
@@ -79,6 +79,12 @@
    "occ_next30": 0.0,
    "occ_last30": 0.83,
    "status": "blocked"
+  },
+  {
+   "name": "Ellure Ember Villa",
+   "occ_next30": 0.03,
+   "occ_last30": 0.3,
+   "status": "occupied"
   },
   {
    "name": "Jimbaran 1 BR No.4",
@@ -132,12 +138,6 @@
    "name": "Villa Vue Berawa",
    "occ_next30": 0.1,
    "occ_last30": 0.63,
-   "status": "occupied"
-  },
-  {
-   "name": "Ellure Ember Villa",
-   "occ_next30": 0.13,
-   "occ_last30": 0.3,
    "status": "occupied"
   },
   {
@@ -216,6 +216,12 @@
    "name": "Green Dream 1",
    "occ_next30": 0.37,
    "occ_last30": 0.97,
+   "status": "occupied"
+  },
+  {
+   "name": "Villa Askara B",
+   "occ_next30": 0.37,
+   "occ_last30": 0.83,
    "status": "occupied"
   },
   {
@@ -475,7 +481,7 @@
    "days_empty": 2,
    "next_checkin": null,
    "days_until_next": null,
-   "rate_today": 2589686
+   "rate_today": 2314360
   },
   {
    "id": "fd21bff2-14cf-4c5f-90a7-32f6d6d0d278",
@@ -596,7 +602,7 @@
    "days_empty": 1,
    "next_checkin": "2027-01-31",
    "days_until_next": 31,
-   "rate_today": 969308
+   "rate_today": 896393
   },
   {
    "id": "887f650d-e194-4850-bc10-a67b8f2d8558",
@@ -657,8 +663,8 @@
    "status": "occupied",
    "checkin_today": true,
    "checkout_today": true,
-   "occ_next7": 1.0,
-   "occ_next30": 0.77,
+   "occ_next7": 0.57,
+   "occ_next30": 0.37,
    "occ_last30": 0.83,
    "adr_last30": 1037145,
    "checkout": "2027-01-03"
@@ -743,11 +749,11 @@
    "status": "occupied",
    "checkin_today": false,
    "checkout_today": false,
-   "occ_next7": 0.57,
-   "occ_next30": 0.13,
+   "occ_next7": 0.14,
+   "occ_next30": 0.03,
    "occ_last30": 0.3,
-   "adr_last30": 1980931,
-   "checkout": "2027-01-04"
+   "adr_last30": 2006482,
+   "checkout": "2027-01-01"
   },
   {
    "id": "07ce487f-d05e-442e-b233-dcc256058724",
