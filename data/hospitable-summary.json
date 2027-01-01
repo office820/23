@@ -1,28 +1,37 @@
 {
- "updated_at": "2026-12-31T22:40:45Z",
+ "updated_at": "2027-01-01T06:40:50Z",
  "date": "2027-01-01",
  "currency": "IDR",
  "kpis": {
   "villas": 46,
   "occupied_today": 39,
-  "empty_today": 2,
-  "blocked_today": 5,
+  "empty_today": 3,
+  "blocked_today": 4,
   "occupancy_today": 0.848,
-  "occupancy_next7": 0.602,
-  "occupancy_next30": 0.346,
+  "occupancy_next7": 0.621,
+  "occupancy_next30": 0.351,
   "occupancy_last30": 0.608,
   "adr_last30": 1945018,
   "revpar_last30": 1182514,
   "revenue_last30": 1631869720,
-  "revenue_on_books_next30": 1090706330,
+  "revenue_on_books_next30": 1092442049,
   "checkins_today": 5,
   "checkouts_today": 8,
-  "new_bookings_24h": 4,
+  "new_bookings_24h": 6,
   "low_volume_count": 32,
-  "avg_rate_empty_today": 2323862,
-  "unsold_value_today": 4647725
+  "avg_rate_empty_today": 1816935,
+  "unsold_value_today": 5450806
  },
  "empty_today": [
+  {
+   "name": "Jimbaran 1 BR No.4",
+   "days_empty": 0,
+   "empty_since": "2027-01-01",
+   "rate_today": 803081,
+   "next_checkin": "2027-01-05",
+   "days_until_next": 4,
+   "occ_next30": 0.23
+  },
   {
    "name": "Localita Jimbaran",
    "days_empty": 0,
@@ -45,13 +54,8 @@
  "blocked_today": [
   {
    "name": "Green Dream 2",
-   "rate_today": 2320212,
-   "next_checkin": null
-  },
-  {
-   "name": "Jimbaran 1 BR No.4",
-   "rate_today": 650934,
-   "next_checkin": null
+   "rate_today": 2870438,
+   "next_checkin": "2027-01-05"
   },
   {
    "name": "Villa Kamaya No.2",
@@ -78,18 +82,6 @@
   },
   {
    "name": "Ellure Ember Villa",
-   "occ_next30": 0.0,
-   "occ_last30": 0.33,
-   "status": "blocked"
-  },
-  {
-   "name": "Green Dream 2",
-   "occ_next30": 0.0,
-   "occ_last30": 0.77,
-   "status": "blocked"
-  },
-  {
-   "name": "Jimbaran 1 BR No.4",
    "occ_next30": 0.0,
    "occ_last30": 0.33,
    "status": "blocked"
@@ -179,9 +171,21 @@
    "status": "occupied"
   },
   {
+   "name": "Green Dream 2",
+   "occ_next30": 0.17,
+   "occ_last30": 0.77,
+   "status": "blocked"
+  },
+  {
    "name": "Jimbaran 2 BR",
    "occ_next30": 0.17,
    "occ_last30": 0.4,
+   "status": "occupied"
+  },
+  {
+   "name": "Villa Localita GWK",
+   "occ_next30": 0.17,
+   "occ_last30": 0.43,
    "status": "occupied"
   },
   {
@@ -195,6 +199,12 @@
    "occ_next30": 0.23,
    "occ_last30": 1.0,
    "status": "occupied"
+  },
+  {
+   "name": "Jimbaran 1 BR No.4",
+   "occ_next30": 0.23,
+   "occ_last30": 0.33,
+   "status": "empty"
   },
   {
    "name": "Villa Hidden Kana Ubud",
@@ -218,12 +228,6 @@
    "name": "Villa Askara C",
    "occ_next30": 0.3,
    "occ_last30": 0.9,
-   "status": "occupied"
-  },
-  {
-   "name": "Villa Localita GWK",
-   "occ_next30": 0.3,
-   "occ_last30": 0.43,
    "status": "occupied"
   },
   {
@@ -509,15 +513,15 @@
    "status": "blocked",
    "checkin_today": false,
    "checkout_today": false,
-   "occ_next7": 0.0,
-   "occ_next30": 0.0,
+   "occ_next7": 0.43,
+   "occ_next30": 0.17,
    "occ_last30": 0.77,
    "adr_last30": 1475131,
    "empty_since": "2026-12-29",
    "days_empty": 3,
-   "next_checkin": null,
-   "days_until_next": null,
-   "rate_today": 2320212
+   "next_checkin": "2027-01-05",
+   "days_until_next": 4,
+   "rate_today": 2870438
   },
   {
    "id": "fd21bff2-14cf-4c5f-90a7-32f6d6d0d278",
@@ -596,7 +600,7 @@
    "checkin_today": true,
    "checkout_today": true,
    "occ_next7": 0.71,
-   "occ_next30": 0.3,
+   "occ_next30": 0.17,
    "occ_last30": 0.43,
    "adr_last30": 2063813,
    "checkout": "2027-01-06"
@@ -618,18 +622,18 @@
    "id": "df24e473-14ac-4ba9-966e-146beda06d12",
    "name": "Jimbaran 1 BR No.4",
    "bedrooms": 1,
-   "status": "blocked",
+   "status": "empty",
    "checkin_today": false,
    "checkout_today": true,
-   "occ_next7": 0.0,
-   "occ_next30": 0.0,
+   "occ_next7": 0.43,
+   "occ_next30": 0.23,
    "occ_last30": 0.33,
    "adr_last30": 849929,
    "empty_since": "2027-01-01",
    "days_empty": 0,
-   "next_checkin": null,
-   "days_until_next": null,
-   "rate_today": 650934
+   "next_checkin": "2027-01-05",
+   "days_until_next": 4,
+   "rate_today": 803081
   },
   {
    "id": "207b38bd-3e56-4451-9e6f-70657ae5ade1",
